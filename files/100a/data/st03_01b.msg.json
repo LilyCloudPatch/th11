@@ -1,0 +1,365 @@
+{
+  "schema": "lilypatch.text.v1",
+  "target_id": "th11_100a",
+  "resource": "data/st03_01b.msg",
+  "entries": {
+    "text-000": {
+      "original_lines": [
+        "何なんだ？",
+        "こいつ"
+      ],
+      "translated_lines": [
+        "搞什么呀？",
+        "这家伙"
+      ]
+    },
+    "text-001": {
+      "original_lines": [
+        "パチェ（さっきの妖怪の事を調べたわ）"
+      ],
+      "translated_lines": [
+        "帕琪 (查到刚才那个妖怪的资料了)"
+      ]
+    },
+    "text-002": {
+      "original_lines": [
+        "パチェ（さっきのは橋姫",
+        "　　　　橋を守っている嫉妬狂いの妖怪）"
+      ],
+      "translated_lines": [
+        "帕琪 (刚才那个妖怪叫桥姬",
+        "　　  守护桥梁，妒意狂虐的妖怪)"
+      ]
+    },
+    "text-003": {
+      "original_lines": [
+        "おい、さっきの妖怪より目の前の妖怪の事",
+        "調べてくれよ"
+      ],
+      "translated_lines": [
+        "喂，比起调查刚才那个妖怪",
+        "倒是查一下眼前的这个妖怪呀"
+      ]
+    },
+    "text-004": {
+      "original_lines": [
+        "どうした、息が上がっているよ？",
+        "もう降参かい？"
+      ],
+      "translated_lines": [
+        "怎么了，呼吸加快了哟？",
+        "就要投降了吗？"
+      ]
+    },
+    "text-005": {
+      "original_lines": [
+        "パチェ（……そんなにすぐには調べられない）"
+      ],
+      "translated_lines": [
+        "帕琪 (……不可能马上就查得出来的)"
+      ]
+    },
+    "text-006": {
+      "original_lines": [
+        "役に立たないな"
+      ],
+      "translated_lines": [
+        "真派不上用场呢"
+      ]
+    },
+    "text-007": {
+      "original_lines": [
+        "どうした？",
+        "私が何者か調べたいのか？"
+      ],
+      "translated_lines": [
+        "怎么?",
+        "想调查我是谁吗?"
+      ]
+    },
+    "text-008": {
+      "original_lines": [
+        "おう！　よく判ったな",
+        "その通りだ、ついでに弱点も教えてくれ"
+      ],
+      "translated_lines": [
+        "哦！你很清楚嘛",
+        "就是这样，顺便把弱点也告诉我吧"
+      ]
+    },
+    "text-009": {
+      "original_lines": [
+        "私は山の四天王の一人、力の勇儀"
+      ],
+      "translated_lines": [
+        "我是山之四天王之一，力之勇仪"
+      ]
+    },
+    "text-010": {
+      "original_lines": [
+        "弱点は、煎った豆だね"
+      ],
+      "translated_lines": [
+        "弱点是，炒豆吧"
+      ]
+    },
+    "text-011": {
+      "original_lines": [
+        "ふむ、最初からこうすれば良かったんだ",
+        "ま、煎った豆なんて持ってないがな"
+      ],
+      "translated_lines": [
+        "嗯、一开始说清不就好了嘛",
+        "虽然，身上没带什么炒豆"
+      ]
+    },
+    "text-012": {
+      "original_lines": [
+        "パチェ（……",
+        "　　　　煎った豆が弱点……？）"
+      ],
+      "translated_lines": [
+        "帕琪 (……",
+        "　　  炒豆是弱点……？)"
+      ]
+    },
+    "text-013": {
+      "original_lines": [
+        "パチェ（煎った豆……",
+        "　　　　うーん、まさかね）"
+      ],
+      "translated_lines": [
+        "帕琪 (炒豆……",
+        "　　  嗯—、应该不会吧)"
+      ]
+    },
+    "text-014": {
+      "original_lines": [
+        "お前、何をしにこんな処まで来たんだい？"
+      ],
+      "translated_lines": [
+        "你这家伙，来这地方干什么呢？"
+      ]
+    },
+    "text-015": {
+      "original_lines": [
+        "それが困った事に私にもさっぱりだ"
+      ],
+      "translated_lines": [
+        "伤脑筋的是，我也是给蒙在鼓里呀"
+      ]
+    },
+    "text-016": {
+      "original_lines": [
+        "パチェ（目的地はここではない",
+        "　　　　邪魔する者は蹴散らして進んで）"
+      ],
+      "translated_lines": [
+        "帕琪 (还没到目的地",
+        "　　  把挡路的人全部打垮，继续前进)"
+      ]
+    },
+    "text-017": {
+      "original_lines": [
+        "乱暴だな"
+      ],
+      "translated_lines": [
+        "这很暴力啊"
+      ]
+    },
+    "text-018": {
+      "original_lines": [
+        "乱暴だね"
+      ],
+      "translated_lines": [
+        "的确很暴力"
+      ]
+    },
+    "text-019": {
+      "original_lines": [
+        "乱暴な者は大好きだ"
+      ],
+      "translated_lines": [
+        "我就喜欢暴力的人"
+      ]
+    },
+    "text-020": {
+      "original_lines": [
+        "でも、口だけの奴はここで死ぬ！",
+        "しっかりと試させて貰うよ"
+      ],
+      "translated_lines": [
+        "但是如果只是嘴上说说就给我死在这里吧！",
+        "我会认认真真地测试你哟"
+      ]
+    },
+    "text-021": {
+      "original_lines": [
+        "お見事！"
+      ],
+      "translated_lines": [
+        "漂亮！"
+      ]
+    },
+    "text-022": {
+      "original_lines": [
+        "その腕っ節、流石にここまで一人で",
+        "降りてくるだけあるね"
+      ],
+      "translated_lines": [
+        "这么强的力量，难怪可以单枪匹马",
+        "来到这么深的地方"
+      ]
+    },
+    "text-023": {
+      "original_lines": [
+        "パチェ（……さ、次に行くよ",
+        "　　　　そいつは……放っておこう）"
+      ],
+      "translated_lines": [
+        "帕琪 (……好了，往前走吧",
+        "　　  这家伙……放置她好了)"
+      ]
+    },
+    "text-024": {
+      "original_lines": [
+        "って、行き先判ってるのか？"
+      ],
+      "translated_lines": [
+        "我说，知道前面怎么走吗？"
+      ]
+    },
+    "text-025": {
+      "original_lines": [
+        "私にはここがどこだかすら判らんのに"
+      ],
+      "translated_lines": [
+        "我连我现在在哪里都不知道"
+      ]
+    },
+    "text-026": {
+      "original_lines": [
+        "ここは旧地獄",
+        "地上の妖怪が干渉できない監獄さ"
+      ],
+      "translated_lines": [
+        "这里是旧地狱",
+        "地上的妖怪无法干涉的监狱"
+      ]
+    },
+    "text-027": {
+      "original_lines": [
+        "お前は私に勝った",
+        "お望みならば、何処にだって案内してやるよ"
+      ],
+      "translated_lines": [
+        "你打赢了我",
+        "只要你愿意，我愿给你引路到任何地方"
+      ]
+    },
+    "text-028": {
+      "original_lines": [
+        "パチェ（……じゃあ、間欠泉を出している奴の",
+        "　　　　居る処に案内して）"
+      ],
+      "translated_lines": [
+        "帕琪 (……那么，带她去引发间歇泉的",
+        "　　  那个人住的地方)"
+      ]
+    },
+    "text-029": {
+      "original_lines": [
+        "間欠泉か……",
+        "そうだね、この先の地霊殿に行ってみな？"
+      ],
+      "translated_lines": [
+        "间歇泉么……",
+        "这样啊，去一下前面的地灵殿吧？"
+      ]
+    },
+    "text-030": {
+      "original_lines": [
+        "人間にはちときついかも知れんが……",
+        "ま、十分腕は立つようだしね"
+      ],
+      "translated_lines": [
+        "对人类来说可能有点难度呢……",
+        "不过，看样子你的力量可以足够应付"
+      ]
+    },
+    "text-031": {
+      "original_lines": [
+        "お前に勝ったぐらいじゃ自慢にもならん"
+      ],
+      "translated_lines": [
+        "只不过打败了你而已，没什么值得自夸的"
+      ]
+    },
+    "text-032": {
+      "original_lines": [
+        "パチェ（良く見て、そいつは戦いの最中",
+        "　　　　お酒を一滴も零さず飲み干した）"
+      ],
+      "translated_lines": [
+        "帕琪 (好好瞧瞧，那家伙在战斗中",
+        "　　  还能把酒一滴也不洒地喝干呢)"
+      ]
+    },
+    "text-033": {
+      "original_lines": [
+        "パチェ（それに煎った豆が苦手",
+        "　　　　……貴方は腕を試されただけよ）"
+      ],
+      "translated_lines": [
+        "帕琪 (还有弱点是炒豆",
+        "　　  ……你只是被小小测试了一下而已)"
+      ]
+    },
+    "text-034": {
+      "original_lines": [
+        "あんた、なかなかやるね"
+      ],
+      "translated_lines": [
+        "你，还挺能干的嘛"
+      ]
+    },
+    "text-035": {
+      "original_lines": [
+        "何者か知らんけど、",
+        "暴れる奴には暴れて迎えるのが礼儀ってね！"
+      ],
+      "translated_lines": [
+        "虽然不知道你是什么人",
+        "不过以暴制暴可是礼仪来的呢！"
+      ]
+    },
+    "text-036": {
+      "original_lines": [
+        "気に入った！"
+      ],
+      "translated_lines": [
+        "你真不赖！"
+      ]
+    },
+    "text-037": {
+      "original_lines": [
+        "もっと愉しませてあげるから",
+        "駄目になるまでついてきなよ！"
+      ],
+      "translated_lines": [
+        "我会让你更加愉快的",
+        "一直跟着我来直到撑不住为止吧！"
+      ]
+    },
+    "text-038": {
+      "original_lines": [
+        "お？",
+        "付いていくのは気が進まんが"
+      ],
+      "translated_lines": [
+        "哦？",
+        "不过我可没兴趣跟着你走"
+      ]
+    }
+  }
+}

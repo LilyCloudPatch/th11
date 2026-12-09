@@ -1,0 +1,189 @@
+{
+  "schema": "lilypatch.text.v1",
+  "target_id": "th11_100a",
+  "resource": "data/st02_00c.msg",
+  "entries": {
+    "text-000": {
+      "original_lines": [
+        "この穴、何処まで続いているのよ！"
+      ],
+      "translated_lines": [
+        "这个洞窟，究竟延伸到哪里才算完啊！"
+      ]
+    },
+    "text-001": {
+      "original_lines": [
+        "文（……深いですね）"
+      ],
+      "translated_lines": [
+        "文 (……很深呢)"
+      ]
+    },
+    "text-002": {
+      "original_lines": [
+        "文（地下にこんな穴が空いていては",
+        "　　地上の強度が心配です）"
+      ],
+      "translated_lines": [
+        "文 (在地下有这种程度的空穴",
+        "　  不禁让人为地面的强度担心)"
+      ]
+    },
+    "text-003": {
+      "original_lines": [
+        "地上の心配って、地震の心配の事？"
+      ],
+      "translated_lines": [
+        "为地面而担心，是说担心地震么？"
+      ]
+    },
+    "text-004": {
+      "original_lines": [
+        "地下に降りてきたって地震の事は",
+        "判らないわよ"
+      ],
+      "translated_lines": [
+        "就算跑到地底下也",
+        "不会搞明白地震的事啦"
+      ]
+    },
+    "text-005": {
+      "original_lines": [
+        "ん？　地震ならもう心配は要らないわ",
+        "神社さえ守れば"
+      ],
+      "translated_lines": [
+        "嗯？地震的话已经不用担心了哦",
+        "只要守护好神社的话"
+      ]
+    },
+    "text-006": {
+      "original_lines": [
+        "そうなの？",
+        "ふーん、へぇー、ま、良いけどね"
+      ],
+      "translated_lines": [
+        "是这样么？",
+        "唔—，诶—，算了，无所谓"
+      ]
+    },
+    "text-007": {
+      "original_lines": [
+        "文（何かでましたよ？",
+        "　　……ってさっき見た雑魚ですね）"
+      ],
+      "translated_lines": [
+        "文 (冒出什么东西了哦？",
+        "　  ……啊，是刚才的杂鱼呀)"
+      ]
+    },
+    "text-008": {
+      "original_lines": [
+        "文（何か面白い事をしてくれるの",
+        "　　でしょうか？）"
+      ],
+      "translated_lines": [
+        "文 (不知道会不会做些",
+        "　  有趣的事呢？)"
+      ]
+    },
+    "text-009": {
+      "original_lines": [
+        "面白い事？"
+      ],
+      "translated_lines": [
+        "有趣的事？"
+      ]
+    },
+    "text-010": {
+      "original_lines": [
+        "面白い事は貴方がしてくれるんでしょ？"
+      ],
+      "translated_lines": [
+        "有趣的事该你来做才对吧？"
+      ]
+    },
+    "text-011": {
+      "original_lines": [
+        "面白い事をしたくてこんな地下深くに降り",
+        "てきている訳じゃない"
+      ],
+      "translated_lines": [
+        "我可不是为了做什么有趣的事",
+        "才到这么深的地下来"
+      ]
+    },
+    "text-012": {
+      "original_lines": [
+        "大体、面白い事なんていつでも",
+        "みられるじゃないの"
+      ],
+      "translated_lines": [
+        "再说，有趣的事不是随时",
+        "都可以见得到嘛"
+      ]
+    },
+    "text-013": {
+      "original_lines": [
+        "他に面白い事があるって言うの？",
+        "妬ましいわね"
+      ],
+      "translated_lines": [
+        "你是说还有其他有趣的事吗？",
+        "真令人嫉妒"
+      ]
+    },
+    "text-014": {
+      "original_lines": [
+        "そんな妬ましい貴方は、退屈な私に面白い事を",
+        "見せる必要がある！"
+      ],
+      "translated_lines": [
+        "如此令人嫉妒的你，有必要让无聊的我",
+        "见识一下有趣的事！"
+      ]
+    },
+    "text-015": {
+      "original_lines": [
+        "私は取材に来た訳じゃないの"
+      ],
+      "translated_lines": [
+        "我可不是来取材的"
+      ]
+    },
+    "text-016": {
+      "original_lines": [
+        "文（取材はついでですよ",
+        "　　目的は貴方に巨悪を叩いて貰う事）"
+      ],
+      "translated_lines": [
+        "文 (取材只是顺便的啦",
+        "　  主要目的是请你打倒邪恶势力呀)"
+      ]
+    },
+    "text-017": {
+      "original_lines": [
+        "大体、あんたが自分でやればいいのに"
+      ],
+      "translated_lines": [
+        "基本上，这种事你自己来就好了吧"
+      ]
+    },
+    "text-018": {
+      "original_lines": [
+        "文（妖怪には苦手な力もあるって事ですよ）"
+      ],
+      "translated_lines": [
+        "文 (就是说，妖怪也有不擅长应付的力量呀)"
+      ]
+    },
+    "text-019": {
+      "original_lines": [
+        "人間だって、地下は苦手よ"
+      ],
+      "translated_lines": [
+        "人类也不擅长应付地底啊"
+      ]
+    }
+  }
+}

@@ -1,0 +1,540 @@
+{
+  "schema": "lilypatch.text.v1",
+  "target_id": "th11_100a",
+  "resource": "data/st04_00c.msg",
+  "entries": {
+    "text-000": {
+      "original_lines": [
+        "この家が怪しいって言うの？"
+      ],
+      "translated_lines": [
+        "你说这间宅子有古怪？"
+      ]
+    },
+    "text-001": {
+      "original_lines": [
+        "文（はい、ネタの臭いがプンプンします）"
+      ],
+      "translated_lines": [
+        "文 (是的，新闻素材的气息简直是扑面而来)"
+      ]
+    },
+    "text-002": {
+      "original_lines": [
+        "地上まで臭いが伝わるのかしらね"
+      ],
+      "translated_lines": [
+        "这气息难道还能传上地面不成？"
+      ]
+    },
+    "text-003": {
+      "original_lines": [
+        "ところでさっきの話なんだけど",
+        "怨霊がどうとかって"
+      ],
+      "translated_lines": [
+        "话说回来，刚才的话题",
+        "怨灵怎样怎样的"
+      ]
+    },
+    "text-004": {
+      "original_lines": [
+        "文（ああ、怨霊ですか……間欠泉から怨霊が",
+        "　　湧いて出てきているのは確かですが）"
+      ],
+      "translated_lines": [
+        "文 (啊啊，怨灵是吗……从间歇泉处涌出了怨灵",
+        "　  这的确是事实)"
+      ]
+    },
+    "text-005": {
+      "original_lines": [
+        "文（地底で貴方が自由に動けるように",
+        "　　利用したに過ぎません）"
+      ],
+      "translated_lines": [
+        "文 (但只不过是利用这事",
+        "　  来使你可以在地下自由行动而已)"
+      ]
+    },
+    "text-006": {
+      "original_lines": [
+        "はい？"
+      ],
+      "translated_lines": [
+        "哈？"
+      ]
+    },
+    "text-007": {
+      "original_lines": [
+        "文（ま、気にせず……",
+        "　　この不思議な館を隈無く調査しましょう）"
+      ],
+      "translated_lines": [
+        "文 (诶，请不要在意……",
+        "　  仔细搜查一下这间不可思议的宅邸吧)"
+      ]
+    },
+    "text-008": {
+      "original_lines": [
+        "……珍しく騒がしいわ"
+      ],
+      "translated_lines": [
+        "……敝宅能这么热闹，还真是少有"
+      ]
+    },
+    "text-009": {
+      "original_lines": [
+        "この地霊殿に訪客なんていつ以来かしら？"
+      ],
+      "translated_lines": [
+        "这地灵殿都不知多久没有迎接过客人了"
+      ]
+    },
+    "text-010": {
+      "original_lines": [
+        "おっと、何かいたわよ？"
+      ],
+      "translated_lines": [
+        "啊咧，好像有什么人在？"
+      ]
+    },
+    "text-011": {
+      "original_lines": [
+        "そりゃいますよ",
+        "私の家だもの"
+      ],
+      "translated_lines": [
+        "当然了",
+        "这儿就是我家嘛"
+      ]
+    },
+    "text-012": {
+      "original_lines": [
+        "文（一応挨拶した方が良くありませんか？）"
+      ],
+      "translated_lines": [
+        "文 (总之先打声招呼比较好吧？)"
+      ]
+    },
+    "text-013": {
+      "original_lines": [
+        "およよ、地上からきました巫女の霊夢です"
+      ],
+      "translated_lines": [
+        "哦哟哟，我是从地上来的巫女，名叫灵梦"
+      ]
+    },
+    "text-014": {
+      "original_lines": [
+        "私はさとり、この地霊殿の主です"
+      ],
+      "translated_lines": [
+        "我是觉，这幢地灵殿的主人"
+      ]
+    },
+    "text-015": {
+      "original_lines": [
+        "……ふーん"
+      ],
+      "translated_lines": [
+        "……嗯~"
+      ]
+    },
+    "text-016": {
+      "original_lines": [
+        "……随分と私を警戒してるわね",
+        "押しかけてきたのは貴方の方なのに"
+      ],
+      "translated_lines": [
+        "……对我抱着颇为警戒的态度呢",
+        "明明不请自来的是你们才对"
+      ]
+    },
+    "text-017": {
+      "original_lines": [
+        "いや別に警戒なんてしてないけど"
+      ],
+      "translated_lines": [
+        "诶，其实并没有警戒什么呀"
+      ]
+    },
+    "text-018": {
+      "original_lines": [
+        "文（貴方の屋敷が見事でしたので",
+        "　　ちょっと取材させて頂きたく）"
+      ],
+      "translated_lines": [
+        "文 (因为您的宅邸如此富丽堂皇",
+        "　  所以来采访一下)"
+      ]
+    },
+    "text-019": {
+      "original_lines": [
+        "……ん？",
+        "心にも思っていない事を喋るのね"
+      ],
+      "translated_lines": [
+        "……嗯？",
+        "还真是会信口开河"
+      ]
+    },
+    "text-020": {
+      "original_lines": [
+        "文（え？）"
+      ],
+      "translated_lines": [
+        "文 (诶？)"
+      ]
+    },
+    "text-021": {
+      "original_lines": [
+        "私には一切隠し事は出来ません"
+      ],
+      "translated_lines": [
+        "在我面前你什么事也别想隐瞒"
+      ]
+    },
+    "text-022": {
+      "original_lines": [
+        "貴方の考えている事は口から出る言葉より",
+        "物を伝えます"
+      ],
+      "translated_lines": [
+        "你的心中所想远比你嘴上说的",
+        "更能反映真相"
+      ]
+    },
+    "text-023": {
+      "original_lines": [
+        "どゆこと？"
+      ],
+      "translated_lines": [
+        "怎么回事？"
+      ]
+    },
+    "text-024": {
+      "original_lines": [
+        "……「面倒だから温泉を諦めようかなぁ」"
+      ],
+      "translated_lines": [
+        "……「真麻烦，干脆放弃温泉算了」"
+      ]
+    },
+    "text-025": {
+      "original_lines": [
+        "ギク"
+      ],
+      "translated_lines": [
+        "吓"
+      ]
+    },
+    "text-026": {
+      "original_lines": [
+        "……「何で考えている事が判るのかしら？」"
+      ],
+      "translated_lines": [
+        "……「她怎么知道我在想什么？」"
+      ]
+    },
+    "text-027": {
+      "original_lines": [
+        "ひえー"
+      ],
+      "translated_lines": [
+        "呜咕—"
+      ]
+    },
+    "text-028": {
+      "original_lines": [
+        "……「気持ち悪いから口を封じよう」",
+        "ですって？"
+      ],
+      "translated_lines": [
+        "……「真恶心，封住她的嘴好了」",
+        "是吗？"
+      ]
+    },
+    "text-029": {
+      "original_lines": [
+        "心が読めるって言うのね？",
+        "喋る手間が省けて楽だわ"
+      ],
+      "translated_lines": [
+        "你会读心术的是吧？",
+        "省下说话的时间了，真轻松"
+      ]
+    },
+    "text-030": {
+      "original_lines": [
+        "文（何と言うことでしょう",
+        "　　心を読む妖怪がいたなんて）"
+      ],
+      "translated_lines": [
+        "文 (这是怎么回事",
+        "　  居然存在能够读心的妖怪)"
+      ]
+    },
+    "text-031": {
+      "original_lines": [
+        "文（……ふむふむ",
+        "　　面白い記事が書けそうです）"
+      ],
+      "translated_lines": [
+        "文 (……哼哼",
+        "　  看来能写出一篇有趣的报道了)"
+      ]
+    },
+    "text-032": {
+      "original_lines": [
+        "……ニヤニヤ"
+      ],
+      "translated_lines": [
+        "……唔嘻嘻"
+      ]
+    },
+    "text-033": {
+      "original_lines": [
+        "……「さーてどうやって退治しようかな」"
+      ],
+      "translated_lines": [
+        "……「那么，接下来怎么降伏这个妖怪呢」"
+      ]
+    },
+    "text-034": {
+      "original_lines": [
+        "もっと心を読んで"
+      ],
+      "translated_lines": [
+        "继续往下读"
+      ]
+    },
+    "text-035": {
+      "original_lines": [
+        "……「こんな弾幕が良いのかなー」",
+        "……「それともあんな弾幕が」"
+      ],
+      "translated_lines": [
+        "……「是用这种弹幕好呢——」",
+        "……「还是用那种弹幕好呢」"
+      ]
+    },
+    "text-036": {
+      "original_lines": [
+        "文（一体何を想像してるのでしょうか？）"
+      ],
+      "translated_lines": [
+        "文 (究竟在想些什么东西呢？)"
+      ]
+    },
+    "text-037": {
+      "original_lines": [
+        "愚かな人間ね"
+      ],
+      "translated_lines": [
+        "真是愚蠢的人类"
+      ]
+    },
+    "text-038": {
+      "original_lines": [
+        "無駄な考えが自らの心象に苦しめられる",
+        "事になると言うのに"
+      ],
+      "translated_lines": [
+        "胡思乱想的结果",
+        "明明只会被自己的心象所折磨啊"
+      ]
+    },
+    "text-039": {
+      "original_lines": [
+        "出来るわね",
+        "地上の人間だと思って舐めてたわ"
+      ],
+      "translated_lines": [
+        "你还真行啊",
+        "不该因为你是地上的人类而小看你的"
+      ]
+    },
+    "text-040": {
+      "original_lines": [
+        "こんな大きな館に住んでるからどんな奴と",
+        "思いきや、大した事なかったわね"
+      ],
+      "translated_lines": [
+        "本以为住这么大间宅子的家伙应该有点水平",
+        "没想到也不过如此"
+      ]
+    },
+    "text-041": {
+      "original_lines": [
+        "文（今の技は……）"
+      ],
+      "translated_lines": [
+        "文 (刚才那些招数……)"
+      ]
+    },
+    "text-042": {
+      "original_lines": [
+        "貴方は何故こんな地底深くまで降りてきた",
+        "のでしょう？"
+      ],
+      "translated_lines": [
+        "你来到这地底深处",
+        "究竟有何贵干？"
+      ]
+    },
+    "text-043": {
+      "original_lines": [
+        "心の中にはまだ迷いが多すぎて目的がよく",
+        "見えないのです"
+      ],
+      "translated_lines": [
+        "你的心中疑惑太多",
+        "看不出来具体的目的"
+      ]
+    },
+    "text-044": {
+      "original_lines": [
+        "文（あ、んーそうですね。地上に間欠泉と共に",
+        "　　怨霊が出てきているのです）"
+      ],
+      "translated_lines": [
+        "文 (啊，嗯——是这样的。有怨灵伴随着间歇泉",
+        "　  一道涌出地面了)"
+      ]
+    },
+    "text-045": {
+      "original_lines": [
+        "文（いくつか訊ねてみましたが、今のところ",
+        "　　それに関わる者は見つかりませんでした）"
+      ],
+      "translated_lines": [
+        "文 (虽然做了种种调查",
+        "　  至今还未找到跟这件事相关的人)"
+      ]
+    },
+    "text-046": {
+      "original_lines": [
+        "間欠泉？　怨霊？"
+      ],
+      "translated_lines": [
+        "间歇泉？怨灵？"
+      ]
+    },
+    "text-047": {
+      "original_lines": [
+        "うーむ……もしかしたら心当たりがあるかも",
+        "知れない"
+      ],
+      "translated_lines": [
+        "嗯……也许",
+        "我能提供点线索"
+      ]
+    },
+    "text-048": {
+      "original_lines": [
+        "え？"
+      ],
+      "translated_lines": [
+        "诶？"
+      ]
+    },
+    "text-049": {
+      "original_lines": [
+        "そんな事が出来るのは私のペットぐらい",
+        "ですから"
+      ],
+      "translated_lines": [
+        "这种事的话",
+        "也只有我的宠物能做得出来"
+      ]
+    },
+    "text-050": {
+      "original_lines": [
+        "文（ペット……",
+        "　　さっきの猫ですかね）"
+      ],
+      "translated_lines": [
+        "文 (宠物……",
+        "　  会是刚才的那只猫么)"
+      ]
+    },
+    "text-051": {
+      "original_lines": [
+        "調べたいのなら",
+        "中庭を開けてあげましょう"
+      ],
+      "translated_lines": [
+        "想要调查的话",
+        "我允许你去往中庭吧"
+      ]
+    },
+    "text-052": {
+      "original_lines": [
+        "中庭？"
+      ],
+      "translated_lines": [
+        "中庭？"
+      ]
+    },
+    "text-053": {
+      "original_lines": [
+        "中庭から、さらに地下深くへ潜れます",
+        "そこに私のペットがいます"
+      ],
+      "translated_lines": [
+        "从中庭可以下潜到地底的更深处",
+        "那里有我的宠物"
+      ]
+    },
+    "text-054": {
+      "original_lines": [
+        "乗りかかった船ね",
+        "仕様が無いわ"
+      ],
+      "translated_lines": [
+        "既然上了这条贼船",
+        "只好一路走到黑了"
+      ]
+    },
+    "text-055": {
+      "original_lines": [
+        "「面倒な事言わなくても良いのに」",
+        "ですか……"
+      ],
+      "translated_lines": [
+        "「这么麻烦的事情不说出来不行吗」",
+        "啊咧……"
+      ]
+    },
+    "text-056": {
+      "original_lines": [
+        "済みませんね",
+        "心が読めて"
+      ],
+      "translated_lines": [
+        "真对不起",
+        "看穿了你的心"
+      ]
+    },
+    "text-057": {
+      "original_lines": [
+        "さあ、これからが本番よ！"
+      ],
+      "translated_lines": [
+        "好，现在开始才是高潮呢！"
+      ]
+    },
+    "text-058": {
+      "original_lines": [
+        "|102,18,トラウマ",
+        "眠りを覚ます恐怖の記憶で眠るがいい！"
+      ],
+      "translated_lines": [
+        "|166,0,心　灵　创　伤",
+        "就让你在能使人惊醒的恐怖记忆中",
+        "永远沉眠下去吧！"
+      ]
+    }
+  }
+}

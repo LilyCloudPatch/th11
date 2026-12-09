@@ -1,0 +1,181 @@
+{
+  "schema": "lilypatch.text.v1",
+  "target_id": "th11_100a",
+  "resource": "data/st02_00a.msg",
+  "entries": {
+    "text-000": {
+      "original_lines": [
+        "この穴、何処まで続いているのよ！"
+      ],
+      "translated_lines": [
+        "这个洞窟，究竟延伸到哪里才算完啊！"
+      ]
+    },
+    "text-001": {
+      "original_lines": [
+        "紫（……もうすぐよ）"
+      ],
+      "translated_lines": [
+        "紫 (……马上)"
+      ]
+    },
+    "text-002": {
+      "original_lines": [
+        "紫（もうすぐ、旧都に辿り着く筈）"
+      ],
+      "translated_lines": [
+        "紫 (马上，就该到旧都了)"
+      ]
+    },
+    "text-003": {
+      "original_lines": [
+        "もしかして人間？"
+      ],
+      "translated_lines": [
+        "难道是人类？"
+      ]
+    },
+    "text-004": {
+      "original_lines": [
+        "人間が旧都に何の用？"
+      ],
+      "translated_lines": [
+        "人类去旧都干什么？"
+      ]
+    },
+    "text-005": {
+      "original_lines": [
+        "旧都？"
+      ],
+      "translated_lines": [
+        "旧都？"
+      ]
+    },
+    "text-006": {
+      "original_lines": [
+        "まさか私達の呪われた力を目当てに？"
+      ],
+      "translated_lines": [
+        "难道是看上了我们这被诅咒的力量？"
+      ]
+    },
+    "text-007": {
+      "original_lines": [
+        "紫（……霊夢）"
+      ],
+      "translated_lines": [
+        "紫 (……灵梦)"
+      ]
+    },
+    "text-008": {
+      "original_lines": [
+        "紫（地底の妖怪達は、忌み嫌われた能力を",
+        "　　持つ者ばかり……）"
+      ],
+      "translated_lines": [
+        "紫 (地底的妖怪们",
+        "　  都是拥有受人避讳的禁忌能力的……)"
+      ]
+    },
+    "text-009": {
+      "original_lines": [
+        "紫（出会い頭に倒しなさい）"
+      ],
+      "translated_lines": [
+        "紫 (遇见一个就要打倒一个)"
+      ]
+    },
+    "text-010": {
+      "original_lines": [
+        "むむむ、話が読めないわ"
+      ],
+      "translated_lines": [
+        "唔唔唔，无法理解你在说什么啊"
+      ]
+    },
+    "text-011": {
+      "original_lines": [
+        "私はただ、温泉が楽しめれば良いのに",
+        "何か紫に騙された気がする"
+      ],
+      "translated_lines": [
+        "我虽然只要有温泉可以泡就好了",
+        "但总觉得是被紫给忽悠了"
+      ]
+    },
+    "text-012": {
+      "original_lines": [
+        "紫（ふふふ、騙してなどいないわ）"
+      ],
+      "translated_lines": [
+        "紫 (呵呵呵，才没有忽悠你哦)"
+      ]
+    },
+    "text-013": {
+      "original_lines": [
+        "地上の光が妬ましい",
+        "巡る風が妬ましい"
+      ],
+      "translated_lines": [
+        "地上的光催我妒意",
+        "吹拂的风催我妒意"
+      ]
+    },
+    "text-014": {
+      "original_lines": [
+        "貴方には恨みはないけど",
+        "私が貴方を討つ理由など幾らでも作れるわ"
+      ],
+      "translated_lines": [
+        "虽然对你没有丝毫怨恨",
+        "不过杀掉你的理由无论多少我都可以找出来哦"
+      ]
+    },
+    "text-015": {
+      "original_lines": [
+        "何よ今の奴"
+      ],
+      "translated_lines": [
+        "搞什么啊刚才那家伙"
+      ]
+    },
+    "text-016": {
+      "original_lines": [
+        "紫（彼奴はこの世とあの世を",
+        "　　未練で繋ぐ嫉妬の妖怪）"
+      ],
+      "translated_lines": [
+        "紫 (她是将此世与彼世用",
+        "　  依恋连接起来的嫉妒的妖怪)"
+      ]
+    },
+    "text-017": {
+      "original_lines": [
+        "この世とあの世？"
+      ],
+      "translated_lines": [
+        "此世与彼世？"
+      ]
+    },
+    "text-018": {
+      "original_lines": [
+        "なんかあの世にいける奴が多すぎない？",
+        "死神とか亡霊とか"
+      ],
+      "translated_lines": [
+        "总觉得能够自由地去那个世界的家伙",
+        "太多了吧？死神和亡灵啥的"
+      ]
+    },
+    "text-019": {
+      "original_lines": [
+        "紫（それだけ、人間の死は妖怪にとって",
+        "　　魅力的、って事ですわ）"
+      ],
+      "translated_lines": [
+        "紫 (也就是说，人类的死亡对妖怪来说",
+        "　  很有魅力的呀)"
+      ]
+    }
+  }
+}

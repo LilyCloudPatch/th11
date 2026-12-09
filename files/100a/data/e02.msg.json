@@ -1,0 +1,89 @@
+{
+  "schema": "lilypatch.text.v1",
+  "target_id": "th11_100a",
+  "resource": "data/e02.msg",
+  "entries": {
+    "text-000": {
+      "original_lines": [
+        "　　雪の博麗神社。"
+      ],
+      "translated_lines": [
+        "　　雪中的博丽神社。"
+      ]
+    },
+    "text-001": {
+      "original_lines": [
+        "　　結局、地獄の暑さから逃げ出して来た。"
+      ],
+      "translated_lines": [
+        "　　最后，灵梦从地狱的酷热中逃出来了。"
+      ]
+    },
+    "text-002": {
+      "original_lines": [
+        "　　間欠泉も収まる事は無かった。"
+      ],
+      "translated_lines": [
+        "　　间歇泉也仍然没有停止喷发。"
+      ]
+    },
+    "text-003": {
+      "original_lines": [
+        "霊夢「あーもう。",
+        "　　　地獄鴉だって鴉なんでしょ？"
+      ],
+      "translated_lines": [
+        "灵梦  「啊啊烦死了。",
+        "　　　 地狱鸦也是鸦的一种吧？"
+      ]
+    },
+    "text-004": {
+      "original_lines": [
+        "　　　鴉天狗だって仲間みたいなもんじゃんか」"
+      ],
+      "translated_lines": [
+        "　　　 鸦天狗应该是它们的同伙吧」"
+      ]
+    },
+    "text-005": {
+      "original_lines": [
+        "　　霊夢は、鴉に陰陽玉を投げた。"
+      ],
+      "translated_lines": [
+        "　　灵梦抄起一枚阴阳玉朝着乌鸦砸去。"
+      ]
+    },
+    "text-006": {
+      "original_lines": [
+        "　　勿論、そんな代用品で不満が解決される訳が無かった。"
+      ],
+      "translated_lines": [
+        "　　当然，这么做根本不可能平息她的不满。"
+      ]
+    },
+    "text-007": {
+      "original_lines": [
+        "　"
+      ],
+      "translated_lines": [
+        "　　"
+      ]
+    },
+    "text-008": {
+      "original_lines": [
+        "　　Ending　No.09　　不満があっても逃げない事"
+      ],
+      "translated_lines": [
+        "　　Ending No.09　　有些事即使有不满也无法逃避"
+      ]
+    },
+    "text-009": {
+      "original_lines": [
+        "　　コンティニューしないでクリアを目指そう！"
+      ],
+      "translated_lines": [
+        "　　以不续关通关为目标努力吧！"
+      ]
+    }
+  }
+}

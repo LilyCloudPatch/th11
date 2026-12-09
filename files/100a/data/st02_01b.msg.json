@@ -1,0 +1,183 @@
+{
+  "schema": "lilypatch.text.v1",
+  "target_id": "th11_100a",
+  "resource": "data/st02_01b.msg",
+  "entries": {
+    "text-000": {
+      "original_lines": [
+        "地底の妖怪は体に悪いって",
+        "地底そのものが体に悪そうだが"
+      ],
+      "translated_lines": [
+        "说是地底的妖怪对身体有害",
+        "却好像是地底本身对身体有害耶"
+      ]
+    },
+    "text-001": {
+      "original_lines": [
+        "パチェ（さっきの妖怪の事を調べたわ）"
+      ],
+      "translated_lines": [
+        "帕琪 (查了一下刚刚的妖怪)"
+      ]
+    },
+    "text-002": {
+      "original_lines": [
+        "パチェ（さっきのは土蜘蛛",
+        "　　　　人間を病に冒す困った妖怪）"
+      ],
+      "translated_lines": [
+        "帕琪 (刚刚的叫做土蜘蛛",
+        "　　  使人类染病的麻烦妖怪)"
+      ]
+    },
+    "text-003": {
+      "original_lines": [
+        "病気たぁ勘弁だな",
+        "で、妖怪の弱点とかも判るのか？"
+      ],
+      "translated_lines": [
+        "我不要生病啊",
+        "那么，也知道妖怪的弱点吗？"
+      ]
+    },
+    "text-004": {
+      "original_lines": [
+        "もしかして人間？"
+      ],
+      "translated_lines": [
+        "难道是人类？"
+      ]
+    },
+    "text-005": {
+      "original_lines": [
+        "人間が地底の調査に来たって言うの？"
+      ],
+      "translated_lines": [
+        "人类来地底下做调查？"
+      ]
+    },
+    "text-006": {
+      "original_lines": [
+        "ああそうだ",
+        "きっとそうに違いない"
+      ],
+      "translated_lines": [
+        "啊，是啊",
+        "应该是这样没错"
+      ]
+    },
+    "text-007": {
+      "original_lines": [
+        "悪い事は言わないわ",
+        "ここで大人しく帰った方が良い"
+      ],
+      "translated_lines": [
+        "我这是为你好",
+        "老老实实地回去吧"
+      ]
+    },
+    "text-008": {
+      "original_lines": [
+        "帰る気はさらさらないな"
+      ],
+      "translated_lines": [
+        "我可完全没有回去的意愿呢"
+      ]
+    },
+    "text-009": {
+      "original_lines": [
+        "で、こいつの特徴はなんだ？",
+        "能力とか弱点とか"
+      ],
+      "translated_lines": [
+        "那么，这家伙的特征呢？",
+        "能力、弱点什么的"
+      ]
+    },
+    "text-010": {
+      "original_lines": [
+        "パチェ（そんなにすぐには判らないわよ）"
+      ],
+      "translated_lines": [
+        "帕琪 (这种事情不可能马上就能查到的啦)"
+      ]
+    },
+    "text-011": {
+      "original_lines": [
+        "折角忠告したのに……",
+        "本当に人間は愚かね"
+      ],
+      "translated_lines": [
+        "难得忠告了你的……",
+        "人类真是愚蠢"
+      ]
+    },
+    "text-012": {
+      "original_lines": [
+        "パチェ（けしかけたのは貴方だから",
+        "　　　　自分で何とかしなさいよ）"
+      ],
+      "translated_lines": [
+        "帕琪 (这可是你挑衅的",
+        "　　  自己解决吧)"
+      ]
+    },
+    "text-013": {
+      "original_lines": [
+        "しょうがないな",
+        "じゃ、倒している間に倒し方を調べてくれ"
+      ],
+      "translated_lines": [
+        "真没办法，那就在我打倒她的时候",
+        "帮忙查查打倒她的方法吧"
+      ]
+    },
+    "text-014": {
+      "original_lines": [
+        "おっと、倒してしまった"
+      ],
+      "translated_lines": [
+        "哦，这就打倒了"
+      ]
+    },
+    "text-015": {
+      "original_lines": [
+        "パチェ（……嫉妬に駆られたペルシャ人かな",
+        "　　　　よく判らない）"
+      ],
+      "translated_lines": [
+        "帕琪 (……被嫉妒心驱使的波斯人吗",
+        "　　  搞不大懂呢)"
+      ]
+    },
+    "text-016": {
+      "original_lines": [
+        "何でペルシャ人が土の下にいるんだよ"
+      ],
+      "translated_lines": [
+        "为什么波斯人会在地底下出现呀"
+      ]
+    },
+    "text-017": {
+      "original_lines": [
+        "パチェ（あくまでも推測よ推測",
+        "　　　　メモメモ）"
+      ],
+      "translated_lines": [
+        "帕琪 (只是推测而已啦推测",
+        "　　  先做个笔记)"
+      ]
+    },
+    "text-018": {
+      "original_lines": [
+        "ふむ。何か地底の妖怪の調査に",
+        "利用されている気がしてきたぞ？"
+      ],
+      "translated_lines": [
+        "唔。感觉好像我被利用来",
+        "做地下妖怪的考察了耶？"
+      ]
+    }
+  }
+}

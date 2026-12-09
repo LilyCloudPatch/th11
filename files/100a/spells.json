@@ -1,0 +1,631 @@
+{
+  "schema": "lilypatch.text.v1",
+  "target_id": "th11_100a",
+  "resource": "lilypatch/th11/spells",
+  "entries": {
+    "spell-000": {
+      "original_lines": [
+        "怪奇「釣瓶落としの怪」"
+      ],
+      "translated_lines": [
+        "怪奇「钓瓶落之怪」"
+      ]
+    },
+    "spell-002": {
+      "original_lines": [
+        "罠符「キャプチャーウェブ」"
+      ],
+      "translated_lines": [
+        "罠符「Capture Web」(捕捉之网)"
+      ]
+    },
+    "spell-004": {
+      "original_lines": [
+        "蜘蛛「石窟の蜘蛛の巣」"
+      ],
+      "translated_lines": [
+        "蜘蛛「石窟的蜘蛛巢」"
+      ]
+    },
+    "spell-006": {
+      "original_lines": [
+        "瘴符「フィルドミアズマ」"
+      ],
+      "translated_lines": [
+        "瘴符「Filled Miasma」(瘴气充溢)"
+      ]
+    },
+    "spell-008": {
+      "original_lines": [
+        "瘴気「原因不明の熱病」"
+      ],
+      "translated_lines": [
+        "瘴气「原因不明的热病」"
+      ]
+    },
+    "spell-010": {
+      "original_lines": [
+        "妬符「グリーンアイドモンスター」"
+      ],
+      "translated_lines": [
+        "妒符「Green-Eyed Monster」(绿眼怪兽)"
+      ]
+    },
+    "spell-012": {
+      "original_lines": [
+        "嫉妬「緑色の眼をした見えない怪物」"
+      ],
+      "translated_lines": [
+        "嫉妒「看不见的绿眼怪兽」"
+      ]
+    },
+    "spell-014": {
+      "original_lines": [
+        "花咲爺「華やかなる仁者への嫉妬」"
+      ],
+      "translated_lines": [
+        "开花爷爷「对华丽的仁者之嫉妒」"
+      ]
+    },
+    "spell-016": {
+      "original_lines": [
+        "花咲爺「シロの灰」"
+      ],
+      "translated_lines": [
+        "开花爷爷「小白的灰烬」"
+      ]
+    },
+    "spell-018": {
+      "original_lines": [
+        "舌切雀「謙虚なる富者への片恨」"
+      ],
+      "translated_lines": [
+        "剪舌麻雀「对谦虚的富者之记恨」"
+      ]
+    },
+    "spell-020": {
+      "original_lines": [
+        "舌切雀「大きな葛籠と小さな葛籠」"
+      ],
+      "translated_lines": [
+        "剪舌麻雀「大葛笼与小葛笼」"
+      ]
+    },
+    "spell-022": {
+      "original_lines": [
+        "恨符「丑の刻参り」"
+      ],
+      "translated_lines": [
+        "恨符「丑时参拜」"
+      ]
+    },
+    "spell-024": {
+      "original_lines": [
+        "恨符「丑の刻参り七日目」"
+      ],
+      "translated_lines": [
+        "恨符「丑时参拜第七日」"
+      ]
+    },
+    "spell-026": {
+      "original_lines": [
+        "鬼符「怪力乱神」"
+      ],
+      "translated_lines": [
+        "鬼符「怪力乱神」"
+      ]
+    },
+    "spell-030": {
+      "original_lines": [
+        "怪輪「地獄の苦輪」"
+      ],
+      "translated_lines": [
+        "怪轮「地狱之苦轮」"
+      ]
+    },
+    "spell-032": {
+      "original_lines": [
+        "枷符「咎人の外さぬ枷」"
+      ],
+      "translated_lines": [
+        "枷符「罪人不释之枷」"
+      ]
+    },
+    "spell-034": {
+      "original_lines": [
+        "力業「大江山嵐」"
+      ],
+      "translated_lines": [
+        "力业「大江山岚」"
+      ]
+    },
+    "spell-036": {
+      "original_lines": [
+        "力業「大江山颪」"
+      ],
+      "translated_lines": [
+        "力业「大江山颪」"
+      ]
+    },
+    "spell-038": {
+      "original_lines": [
+        "四天王奥義「三歩必殺」"
+      ],
+      "translated_lines": [
+        "四天王奥义「三步必杀」"
+      ]
+    },
+    "spell-040": {
+      "original_lines": [
+        "四天王奥義「三歩必殺」"
+      ],
+      "translated_lines": [
+        "四天王奥义「三步必杀」"
+      ]
+    },
+    "spell-042": {
+      "original_lines": [
+        "想起「テリブルスーヴニール」"
+      ],
+      "translated_lines": [
+        "回忆「Terrible Souvenir」(恐怖的回忆)"
+      ]
+    },
+    "spell-044": {
+      "original_lines": [
+        "想起「恐怖催眠術」"
+      ],
+      "translated_lines": [
+        "回忆「恐怖催眠术」"
+      ]
+    },
+    "spell-046": {
+      "original_lines": [
+        "想起「二重黒死蝶」"
+      ],
+      "translated_lines": [
+        "回忆「二重黑死蝶」"
+      ]
+    },
+    "spell-050": {
+      "original_lines": [
+        "想起「飛行虫ネスト」"
+      ],
+      "translated_lines": [
+        "回忆「飞行虫之巢」"
+      ]
+    },
+    "spell-054": {
+      "original_lines": [
+        "想起「波と粒の境界」"
+      ],
+      "translated_lines": [
+        "回忆「波与粒的界线」"
+      ]
+    },
+    "spell-058": {
+      "original_lines": [
+        "想起「戸隠山投げ」"
+      ],
+      "translated_lines": [
+        "回忆「户隐山之投」"
+      ]
+    },
+    "spell-062": {
+      "original_lines": [
+        "想起「百万鬼夜行」"
+      ],
+      "translated_lines": [
+        "回忆「百万鬼夜行」"
+      ]
+    },
+    "spell-066": {
+      "original_lines": [
+        "想起「濛々迷霧」"
+      ],
+      "translated_lines": [
+        "回忆「蒙蒙迷雾」"
+      ]
+    },
+    "spell-070": {
+      "original_lines": [
+        "想起「風神木の葉隠れ」"
+      ],
+      "translated_lines": [
+        "回忆「风神木叶隐身术」"
+      ]
+    },
+    "spell-074": {
+      "original_lines": [
+        "想起「天狗のマクロバースト」"
+      ],
+      "translated_lines": [
+        "回忆「天狗巨暴流」"
+      ]
+    },
+    "spell-078": {
+      "original_lines": [
+        "想起「鳥居つむじ風」"
+      ],
+      "translated_lines": [
+        "回忆「鸟居旋风」"
+      ]
+    },
+    "spell-082": {
+      "original_lines": [
+        "想起「春の京人形」"
+      ],
+      "translated_lines": [
+        "回忆「春之京都人偶」"
+      ]
+    },
+    "spell-086": {
+      "original_lines": [
+        "想起「ストロードールカミカゼ」"
+      ],
+      "translated_lines": [
+        "回忆「Straw Doll Kamikaze」(稻草人偶神风)"
+      ]
+    },
+    "spell-090": {
+      "original_lines": [
+        "想起「リターンイナニメトネス」"
+      ],
+      "translated_lines": [
+        "回忆「Return Inanimateness」(回归虚无)"
+      ]
+    },
+    "spell-094": {
+      "original_lines": [
+        "想起「マーキュリポイズン」"
+      ],
+      "translated_lines": [
+        "回忆「Mercury Poison」(水银之毒)"
+      ]
+    },
+    "spell-098": {
+      "original_lines": [
+        "想起「プリンセスウンディネ」"
+      ],
+      "translated_lines": [
+        "回忆「Princess Undine」(水精公主)"
+      ]
+    },
+    "spell-102": {
+      "original_lines": [
+        "想起「賢者の石」"
+      ],
+      "translated_lines": [
+        "回忆「贤者之石」"
+      ]
+    },
+    "spell-106": {
+      "original_lines": [
+        "想起「のびーるアーム」"
+      ],
+      "translated_lines": [
+        "回忆「延展手臂」"
+      ]
+    },
+    "spell-110": {
+      "original_lines": [
+        "想起「河童のポロロッカ」"
+      ],
+      "translated_lines": [
+        "回忆「河童之河口浪潮」"
+      ]
+    },
+    "spell-114": {
+      "original_lines": [
+        "想起「光り輝く水底のトラウマ」"
+      ],
+      "translated_lines": [
+        "回忆「粼粼水底之心伤」"
+      ]
+    },
+    "spell-118": {
+      "original_lines": [
+        "猫符「キャッツウォーク」"
+      ],
+      "translated_lines": [
+        "猫符「Cat's Walk」(猫的步伐)"
+      ]
+    },
+    "spell-120": {
+      "original_lines": [
+        "猫符「怨霊猫乱歩」"
+      ],
+      "translated_lines": [
+        "猫符「怨灵猫乱步」"
+      ]
+    },
+    "spell-122": {
+      "original_lines": [
+        "呪精「ゾンビフェアリー」"
+      ],
+      "translated_lines": [
+        "咒精「Zombie Fairy」(僵尸妖精)"
+      ]
+    },
+    "spell-124": {
+      "original_lines": [
+        "呪精「怨霊憑依妖精」"
+      ],
+      "translated_lines": [
+        "咒精「怨灵凭依妖精」"
+      ]
+    },
+    "spell-126": {
+      "original_lines": [
+        "恨霊「スプリーンイーター」"
+      ],
+      "translated_lines": [
+        "恨灵「Spleen Eater」(脾脏蛀食者)"
+      ]
+    },
+    "spell-128": {
+      "original_lines": [
+        "屍霊「食人怨霊」"
+      ],
+      "translated_lines": [
+        "尸灵「食人怨灵」"
+      ]
+    },
+    "spell-130": {
+      "original_lines": [
+        "贖罪「旧地獄の針山」"
+      ],
+      "translated_lines": [
+        "赎罪「旧地狱的针山」"
+      ]
+    },
+    "spell-132": {
+      "original_lines": [
+        "贖罪「昔時の針と痛がる怨霊」"
+      ],
+      "translated_lines": [
+        "赎罪「古时之针与痛楚的怨灵」"
+      ]
+    },
+    "spell-134": {
+      "original_lines": [
+        "「死灰復燃」"
+      ],
+      "translated_lines": [
+        "「死灰复燃」"
+      ]
+    },
+    "spell-136": {
+      "original_lines": [
+        "「小悪霊復活せし」"
+      ],
+      "translated_lines": [
+        "「小恶灵复活」"
+      ]
+    },
+    "spell-138": {
+      "original_lines": [
+        "妖怪「火焔の車輪」"
+      ],
+      "translated_lines": [
+        "妖怪「火焰的车轮」"
+      ]
+    },
+    "spell-142": {
+      "original_lines": [
+        "核熱「ニュークリアフュージョン」"
+      ],
+      "translated_lines": [
+        "核热「Nuclear Fusion」(核聚变)"
+      ]
+    },
+    "spell-144": {
+      "original_lines": [
+        "核熱「ニュークリアエクスカーション」"
+      ],
+      "translated_lines": [
+        "核热「Nuclear Excursion」(核功率骤增）"
+      ]
+    },
+    "spell-145": {
+      "original_lines": [
+        "核熱「核反応制御不能」"
+      ],
+      "translated_lines": [
+        "核热「核反应失控」"
+      ]
+    },
+    "spell-146": {
+      "original_lines": [
+        "爆符「プチフレア」"
+      ],
+      "translated_lines": [
+        "爆符「Petit Flare」(小型耀斑)"
+      ]
+    },
+    "spell-147": {
+      "original_lines": [
+        "爆符「メガフレア」"
+      ],
+      "translated_lines": [
+        "爆符「Mega-Flare」(百万耀斑)"
+      ]
+    },
+    "spell-148": {
+      "original_lines": [
+        "爆符「ギガフレア」"
+      ],
+      "translated_lines": [
+        "爆符「Giga-Flare」(十亿耀斑)"
+      ]
+    },
+    "spell-149": {
+      "original_lines": [
+        "爆符「ペタフレア」"
+      ],
+      "translated_lines": [
+        "爆符「Peta-Flare」(千兆耀斑)"
+      ]
+    },
+    "spell-150": {
+      "original_lines": [
+        "焔星「フィクストスター」"
+      ],
+      "translated_lines": [
+        "焰星「Fixed Star」(恒星)"
+      ]
+    },
+    "spell-152": {
+      "original_lines": [
+        "焔星「プラネタリーレボリューション」"
+      ],
+      "translated_lines": [
+        "焰星「Planetary Revolution」(行星公转)"
+      ]
+    },
+    "spell-153": {
+      "original_lines": [
+        "焔星「十凶星」"
+      ],
+      "translated_lines": [
+        "焰星「十凶星」"
+      ]
+    },
+    "spell-154": {
+      "original_lines": [
+        "「地獄極楽メルトダウン」"
+      ],
+      "translated_lines": [
+        "「地狱极乐熔毁」"
+      ]
+    },
+    "spell-156": {
+      "original_lines": [
+        "「ヘルズトカマク」"
+      ],
+      "translated_lines": [
+        "「Hell's Tokamak」(地狱的托卡马克装置)"
+      ]
+    },
+    "spell-158": {
+      "original_lines": [
+        "「地獄の人工太陽」"
+      ],
+      "translated_lines": [
+        "「地狱的人造太阳」"
+      ]
+    },
+    "spell-160": {
+      "original_lines": [
+        "「サブタレイニアンサン」"
+      ],
+      "translated_lines": [
+        "「Subterranean Sun」(地底太阳)"
+      ]
+    },
+    "spell-162": {
+      "original_lines": [
+        "秘法「九字刺し」"
+      ],
+      "translated_lines": [
+        "秘法「九字切」"
+      ]
+    },
+    "spell-163": {
+      "original_lines": [
+        "奇跡「ミラクルフルーツ」"
+      ],
+      "translated_lines": [
+        "奇迹「Miracle Fruit」(神秘果)"
+      ]
+    },
+    "spell-164": {
+      "original_lines": [
+        "神徳「五穀豊穣ライスシャワー」"
+      ],
+      "translated_lines": [
+        "神德「五谷丰穰米之浴」"
+      ]
+    },
+    "spell-165": {
+      "original_lines": [
+        "表象「夢枕にご先祖総立ち」"
+      ],
+      "translated_lines": [
+        "表象「列祖列宗入梦来」"
+      ]
+    },
+    "spell-166": {
+      "original_lines": [
+        "表象「弾幕パラノイア」"
+      ],
+      "translated_lines": [
+        "表象「弹幕偏执症」"
+      ]
+    },
+    "spell-167": {
+      "original_lines": [
+        "本能「イドの解放」"
+      ],
+      "translated_lines": [
+        "本能「本我的解放」"
+      ]
+    },
+    "spell-168": {
+      "original_lines": [
+        "抑制「スーパーエゴ」"
+      ],
+      "translated_lines": [
+        "抑制「Super Ego」(超我)"
+      ]
+    },
+    "spell-169": {
+      "original_lines": [
+        "反応「妖怪ポリグラフ」"
+      ],
+      "translated_lines": [
+        "反应「妖怪测谎机」"
+      ]
+    },
+    "spell-170": {
+      "original_lines": [
+        "無意識「弾幕のロールシャッハ」"
+      ],
+      "translated_lines": [
+        "潜意识「弹幕的墨迹测验」"
+      ]
+    },
+    "spell-171": {
+      "original_lines": [
+        "復燃「恋の埋火」"
+      ],
+      "translated_lines": [
+        "复燃「恋之埋火」"
+      ]
+    },
+    "spell-172": {
+      "original_lines": [
+        "深層「無意識の遺伝子」"
+      ],
+      "translated_lines": [
+        "深层「无意识的基因」"
+      ]
+    },
+    "spell-173": {
+      "original_lines": [
+        "「嫌われ者のフィロソフィ」"
+      ],
+      "translated_lines": [
+        "「被厌恶者的哲学」"
+      ]
+    },
+    "spell-174": {
+      "original_lines": [
+        "「サブタレイニアンローズ」"
+      ],
+      "translated_lines": [
+        "「Subterranean Rose」(地底蔷薇)"
+      ]
+    }
+  }
+}

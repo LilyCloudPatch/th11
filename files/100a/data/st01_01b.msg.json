@@ -1,0 +1,183 @@
+{
+  "schema": "lilypatch.text.v1",
+  "target_id": "th11_100a",
+  "resource": "data/st01_01b.msg",
+  "entries": {
+    "text-000": {
+      "original_lines": [
+        "洞窟の中なのに風が凄いぜ"
+      ],
+      "translated_lines": [
+        "明明是洞里风却好大啊"
+      ]
+    },
+    "text-001": {
+      "original_lines": [
+        "？？？（……それは地中に大きな空間が",
+        "　　　　存在する証拠）"
+      ],
+      "translated_lines": [
+        "？？？ (……这证明地底下存在着",
+        "　　　  一个很大的空间)"
+      ]
+    },
+    "text-002": {
+      "original_lines": [
+        "……耳鳴りが聞こえるな"
+      ],
+      "translated_lines": [
+        "……怎么还耳鸣了"
+      ]
+    },
+    "text-003": {
+      "original_lines": [
+        "パチェ（……聞こえるかしら？",
+        "　　　　私の声）"
+      ],
+      "translated_lines": [
+        "帕琪 (……能听到吗",
+        "　　  我的声音)"
+      ]
+    },
+    "text-004": {
+      "original_lines": [
+        "何だ？",
+        "何処から聞こえてくるんだ？"
+      ],
+      "translated_lines": [
+        "哦哟？",
+        "从哪里发出的声音啊？"
+      ]
+    },
+    "text-005": {
+      "original_lines": [
+        "パチェ（貴方の周りにいるソレから……）"
+      ],
+      "translated_lines": [
+        "帕琪 (从你身边的那些东西……)"
+      ]
+    },
+    "text-006": {
+      "original_lines": [
+        "おお？",
+        "人間とは珍しい"
+      ],
+      "translated_lines": [
+        "哦哦？",
+        "这里有人类还真是少见呢"
+      ]
+    },
+    "text-007": {
+      "original_lines": [
+        "やっぱり地底のお祭りが目当てなの？",
+        "そんな顔しているし"
+      ],
+      "translated_lines": [
+        "果然是准备去地底的祭典吗？",
+        "都写在脸上了"
+      ]
+    },
+    "text-008": {
+      "original_lines": [
+        "パチェ（気を付けて",
+        "　　　　地底の妖怪は私達とは異なるから）"
+      ],
+      "translated_lines": [
+        "帕琪 (小心",
+        "　　  地底的妖怪和我们是有区别的)"
+      ]
+    },
+    "text-009": {
+      "original_lines": [
+        "何だ？",
+        "見た感じは同じだけど……"
+      ],
+      "translated_lines": [
+        "是么？",
+        "看上去感觉差不多嘛……"
+      ]
+    },
+    "text-010": {
+      "original_lines": [
+        "行くんだったら行く、帰るんだったら帰る"
+      ],
+      "translated_lines": [
+        "要往前走就快点走，要回去就快点回去"
+      ]
+    },
+    "text-011": {
+      "original_lines": [
+        "はっきりしてくれないと私も手出しし難いよ"
+      ],
+      "translated_lines": [
+        "你不决定我也不好动手呀"
+      ]
+    },
+    "text-012": {
+      "original_lines": [
+        "パチェ（地底の妖怪は、体に悪い）"
+      ],
+      "translated_lines": [
+        "帕琪 (地底的妖怪，对身体有害)"
+      ]
+    },
+    "text-013": {
+      "original_lines": [
+        "食べないぜ",
+        "こんな奴"
+      ],
+      "translated_lines": [
+        "不会吃的啦",
+        "这种东西"
+      ]
+    },
+    "text-014": {
+      "original_lines": [
+        "食べなくても体に悪い"
+      ],
+      "translated_lines": [
+        "不吃也会有害哦"
+      ]
+    },
+    "text-015": {
+      "original_lines": [
+        "どれ、久しぶりに人間を病で苦しめると",
+        "しようかな"
+      ],
+      "translated_lines": [
+        "嗯，久违地用疾病来",
+        "折磨人类看看吧"
+      ]
+    },
+    "text-016": {
+      "original_lines": [
+        "ほんとだ",
+        "体に悪そうだな"
+      ],
+      "translated_lines": [
+        "真的耶",
+        "好像会对身体有害呀"
+      ]
+    },
+    "text-017": {
+      "original_lines": [
+        "パチェ（地底には忌み嫌われた妖怪ばかり",
+        "　　　　心してかかりなさい）"
+      ],
+      "translated_lines": [
+        "帕琪 (地底下都是些禁忌的妖怪",
+        "　　  要多加注意)"
+      ]
+    },
+    "text-018": {
+      "original_lines": [
+        "それで自分で行かないで私に行かせたのか？",
+        "ずるい奴だな"
+      ],
+      "translated_lines": [
+        "那你怎么不亲自下来，让我来这里呢？",
+        "狡猾的家伙"
+      ]
+    }
+  }
+}

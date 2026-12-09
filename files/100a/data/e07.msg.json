@@ -1,0 +1,355 @@
+{
+  "schema": "lilypatch.text.v1",
+  "target_id": "th11_100a",
+  "resource": "data/e07.msg",
+  "entries": {
+    "text-000": {
+      "original_lines": [
+        "　　博麗神社。"
+      ],
+      "translated_lines": [
+        "　　博丽神社。"
+      ]
+    },
+    "text-001": {
+      "original_lines": [
+        "　　幻想郷の東の境に位置する神社である。"
+      ],
+      "translated_lines": [
+        "　　坐落于幻想乡东部边境的神社。"
+      ]
+    },
+    "text-002": {
+      "original_lines": [
+        "　　境内はすっかり雪に埋もれていた。"
+      ],
+      "translated_lines": [
+        "　　整个神社已经被茫茫白雪所覆盖。"
+      ]
+    },
+    "text-003": {
+      "original_lines": [
+        "　　地底に潜っていた間に降り積もったのだろう。"
+      ],
+      "translated_lines": [
+        "　　应该是在灵梦潜入地底期间积累起来的吧。"
+      ]
+    },
+    "text-004": {
+      "original_lines": [
+        "空　「いや、だから前に地上から私の元に降りてきた",
+        "　　　神様が居たのよ」"
+      ],
+      "translated_lines": [
+        "　空  「那个，就是说之前有个神明",
+        "　　　 从地上降临到我这里来了」"
+      ]
+    },
+    "text-005": {
+      "original_lines": [
+        "霊夢「その神様に力を貰ったって？"
+      ],
+      "translated_lines": [
+        "灵梦  「从那个神明那里得到了力量吗？"
+      ]
+    },
+    "text-006": {
+      "original_lines": [
+        "　　　わざわざそんな事する神様居るのかなぁ」"
+      ],
+      "translated_lines": [
+        "　　　 有专程跑一趟干这种事的神么」"
+      ]
+    },
+    "text-007": {
+      "original_lines": [
+        "空　「私も目的は良く判らないわ。"
+      ],
+      "translated_lines": [
+        "　空  「我也不是很清楚她们的目的呀。"
+      ]
+    },
+    "text-008": {
+      "original_lines": [
+        "　　　ただ、核融合の力は絶大で有効利用してるけどね」"
+      ],
+      "translated_lines": [
+        "　　　 只是，核聚变的力量巨大所以我在有效利用」"
+      ]
+    },
+    "text-009": {
+      "original_lines": [
+        "霊夢「その神様の特徴を教えてくれる？」"
+      ],
+      "translated_lines": [
+        "灵梦  「能告诉我那个神明的特征么？」"
+      ]
+    },
+    "text-010": {
+      "original_lines": [
+        "空　「地上の山から下りてきた神様だって言ってたかなー。"
+      ],
+      "translated_lines": [
+        "　空  「她们好像自称是从山上下来的神明吧—。"
+      ]
+    },
+    "text-011": {
+      "original_lines": [
+        "　　　何やら山の発展と自分への信仰の為だとか何とか」"
+      ],
+      "translated_lines": [
+        "　　　 还说是为了山的发展和对她们自己的信仰什么的」"
+      ]
+    },
+    "text-012": {
+      "original_lines": [
+        "霊夢「山から下りてきた神様？"
+      ],
+      "translated_lines": [
+        "灵梦  「从山上下来的神明？"
+      ]
+    },
+    "text-013": {
+      "original_lines": [
+        "　　　うーん、思い当たる節は二人ほどあるけど……」"
+      ],
+      "translated_lines": [
+        "　　　 嗯……能想到的倒是有两个家伙……」"
+      ]
+    },
+    "text-014": {
+      "original_lines": [
+        "霊夢「ねえどう思う？　萃香」"
+      ],
+      "translated_lines": [
+        "灵梦  「喂，你怎么想？萃香」"
+      ]
+    },
+    "text-015": {
+      "original_lines": [
+        "萃香「あん？"
+      ],
+      "translated_lines": [
+        "萃香  「啊？"
+      ]
+    },
+    "text-016": {
+      "original_lines": [
+        "　　　気になるんだったら自分で山に登って調べてみなよー」"
+      ],
+      "translated_lines": [
+        "　　　 这么在意的话自己上山去调查一下不就行啦—」"
+      ]
+    },
+    "text-017": {
+      "original_lines": [
+        "霊夢「ふむ」"
+      ],
+      "translated_lines": [
+        "灵梦  「唔唔」"
+      ]
+    },
+    "text-018": {
+      "original_lines": [
+        "萃香「私は間欠泉と怨霊の調べがついたからもう満足」"
+      ],
+      "translated_lines": [
+        "萃香  「我完成了间歇泉和怨灵的调查，已经满足了」"
+      ]
+    },
+    "text-019": {
+      "original_lines": [
+        "霊夢「そういえば、怨霊って何だったの？」"
+      ],
+      "translated_lines": [
+        "灵梦  「话说回来，怨灵是怎么回事呢？」"
+      ]
+    },
+    "text-020": {
+      "original_lines": [
+        "空　「そうそう、間欠泉から怨霊が湧いて出てきてたって？",
+        "　　　そんな事有り得ないんですけどねぇ」"
+      ],
+      "translated_lines": [
+        "　空  「就是就是，你们说从间歇泉涌出了怨灵？",
+        "　　　 这种事情是不可能发生的诶」"
+      ]
+    },
+    "text-021": {
+      "original_lines": [
+        "萃香「おや、判らなかったのかい？"
+      ],
+      "translated_lines": [
+        "萃香  「哦呀，不明白吗？"
+      ]
+    },
+    "text-022": {
+      "original_lines": [
+        "　　　怨霊を湧かせた犯人は――"
+      ],
+      "translated_lines": [
+        "　　　 让怨灵涌出的犯人——"
+      ]
+    },
+    "text-023": {
+      "original_lines": [
+        "　　　あの猫に決まってるじゃないか」"
+      ],
+      "translated_lines": [
+        "　　　 当然是那只猫啦」"
+      ]
+    },
+    "text-024": {
+      "original_lines": [
+        "空　「猫ってお燐の事？」"
+      ],
+      "translated_lines": [
+        "　空  「你是说阿燐？」"
+      ]
+    },
+    "text-025": {
+      "original_lines": [
+        "萃香「そんな名前だったかねぇ」"
+      ],
+      "translated_lines": [
+        "萃香  「好像是叫那个名字吧」"
+      ]
+    },
+    "text-026": {
+      "original_lines": [
+        "空　「何でお燐がそんな事を……」"
+      ],
+      "translated_lines": [
+        "　空  「为什么阿燐要做这种事……」"
+      ]
+    },
+    "text-027": {
+      "original_lines": [
+        "霊夢「妖怪だからじゃん？」"
+      ],
+      "translated_lines": [
+        "灵梦  「因为是妖怪吧？」"
+      ]
+    },
+    "text-028": {
+      "original_lines": [
+        "空　「お燐は明るくて裏表が無くて何か企んだりする猫じゃない」"
+      ],
+      "translated_lines": [
+        "　空  「阿燐她光明磊落，表里如一、不是那种会耍阴谋的猫」"
+      ]
+    },
+    "text-029": {
+      "original_lines": [
+        "萃香「そりゃあ……理由は地上に何かを知らせたかったんだねぇ。"
+      ],
+      "translated_lines": [
+        "萃香  「这个嘛……理由应该是想向地上传达一些信息吧。"
+      ]
+    },
+    "text-030": {
+      "original_lines": [
+        "　　　例えば、友人である地獄の鴉に異変が起きているとかね。"
+      ],
+      "translated_lines": [
+        "　　　 比如说，某个地狱鸦朋友产生了异变什么的。"
+      ]
+    },
+    "text-031": {
+      "original_lines": [
+        "　　　地底の誰が悪い事企んでるのかも判らんから、取り敢えず",
+        "　　　地上に助けを求めた、って所じゃない？"
+      ],
+      "translated_lines": [
+        "　　　 也无法确定是不是地底哪个人有什么不良企图",
+        "　　　 总之先向地面求助了，大概就这样吧？"
+      ]
+    },
+    "text-032": {
+      "original_lines": [
+        "　　　くー、泣けないねぇ。馬鹿だねぇ」"
+      ],
+      "translated_lines": [
+        "　　　 唉—，让人哭不出来啊，你这个傻孩子」"
+      ]
+    },
+    "text-033": {
+      "original_lines": [
+        "　　間欠泉は空の力の余剰分により湧いてしまう為、間欠泉は止まる",
+        "　　事はなかった。"
+      ],
+      "translated_lines": [
+        "　　间歇泉是被阿空力量的剩余部分推动而喷涌出来的",
+        "　　所以间歇泉无法停下来。"
+      ]
+    },
+    "text-034": {
+      "original_lines": [
+        "　　しかし、霊夢が地底に行った直後から怨霊はピタと湧かなくなっ",
+        "　　たのである。"
+      ],
+      "translated_lines": [
+        "　　但是，在灵梦去了地底之后",
+        "　　怨灵的涌出便戛然而止。"
+      ]
+    },
+    "text-035": {
+      "original_lines": [
+        "　　萃香の推測が正しいかどうかは判らなかったが、霊夢は温泉は止",
+        "　　まらなかったという事に満足し、深くは追求しなかった。"
+      ],
+      "translated_lines": [
+        "　　虽然不知道萃香的推测是否正确",
+        "　　灵梦对温泉没有消失这件事很满意，便没有深究。"
+      ]
+    },
+    "text-036": {
+      "original_lines": [
+        "　　しかし、霊夢には何か釈然としない所があった。"
+      ],
+      "translated_lines": [
+        "　　但是，灵梦心里仍然有一些疑点，让她无法释怀。"
+      ]
+    },
+    "text-037": {
+      "original_lines": [
+        "　　地獄鴉に核融合の力を与えた神とは一体何者なのか。"
+      ],
+      "translated_lines": [
+        "　　赐给地狱鸦核聚变之力的神明到底是谁。"
+      ]
+    },
+    "text-038": {
+      "original_lines": [
+        "　　一体何の為にそんな事をしたのか。"
+      ],
+      "translated_lines": [
+        "　　那个神究竟有什么目的。"
+      ]
+    },
+    "text-039": {
+      "original_lines": [
+        "　　霊夢は、落ち着いたら山に行ってみる事にした。"
+      ],
+      "translated_lines": [
+        "　　灵梦决定休整一段时间后，去山上看看。"
+      ]
+    },
+    "text-040": {
+      "original_lines": [
+        "　　Ending　No.02　　温泉に入りたい"
+      ],
+      "translated_lines": [
+        "　　Ending No.02　　想泡温泉呢"
+      ]
+    },
+    "text-041": {
+      "original_lines": [
+        "　　　　　オールクリアおめでとう！　流石だね！"
+      ],
+      "translated_lines": [
+        "　　　恭喜你达成通关！真是厉害！"
+      ]
+    }
+  }
+}

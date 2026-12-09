@@ -1,0 +1,399 @@
+{
+  "schema": "lilypatch.text.v1",
+  "target_id": "th11_100a",
+  "resource": "data/e08.msg",
+  "entries": {
+    "text-000": {
+      "original_lines": [
+        "　　博麗神社。"
+      ],
+      "translated_lines": [
+        "　　博丽神社。"
+      ]
+    },
+    "text-001": {
+      "original_lines": [
+        "　　幻想郷の東の境に位置する神社である。"
+      ],
+      "translated_lines": [
+        "　　坐落于幻想乡东部边境的神社。"
+      ]
+    },
+    "text-002": {
+      "original_lines": [
+        "　　境内はすっかり雪に埋もれていた。"
+      ],
+      "translated_lines": [
+        "　　整个神社已经被茫茫白雪所覆盖。"
+      ]
+    },
+    "text-003": {
+      "original_lines": [
+        "　　地底に潜っていた間に降り積もったのだろう。"
+      ],
+      "translated_lines": [
+        "　　应该是在灵梦潜入地底期间积累起来的吧。"
+      ]
+    },
+    "text-004": {
+      "original_lines": [
+        "文　「出来ました！",
+        "　　　この間の出来事が新聞になりましたよ」"
+      ],
+      "translated_lines": [
+        "　文  「做好了！",
+        "　　　 之前那件事，我给写成报道了哟」"
+      ]
+    },
+    "text-005": {
+      "original_lines": [
+        "霊夢「いらない」"
+      ],
+      "translated_lines": [
+        "灵梦  「不要」"
+      ]
+    },
+    "text-006": {
+      "original_lines": [
+        "文　「はいどうぞ」"
+      ],
+      "translated_lines": [
+        "　文  「给，请读」"
+      ]
+    },
+    "text-007": {
+      "original_lines": [
+        "霊夢「どれどれ……？"
+      ],
+      "translated_lines": [
+        "灵梦  「我看看……？"
+      ]
+    },
+    "text-008": {
+      "original_lines": [
+        "　　　あー？　『博麗神社の巫女、妖怪猫にじゃれつかれる』"
+      ],
+      "translated_lines": [
+        "　　　 啊—？　『博丽神社的巫女被妖怪猫撒欢』"
+      ]
+    },
+    "text-009": {
+      "original_lines": [
+        "　　　『怪奇三本足地獄カラス現る』……？？？"
+      ],
+      "translated_lines": [
+        "　　　 『诡异三足地狱鸦现身』……？？？"
+      ]
+    },
+    "text-010": {
+      "original_lines": [
+        "　　　酷いもんね。この三流妖怪新聞」"
+      ],
+      "translated_lines": [
+        "　　　 实在是很过分呢，这种三流妖怪小报」"
+      ]
+    },
+    "text-011": {
+      "original_lines": [
+        "文　「いやぁそれほどでも」"
+      ],
+      "translated_lines": [
+        "　文  「哎呀没那么好啦」"
+      ]
+    },
+    "text-012": {
+      "original_lines": [
+        "霊夢「ってさあ、あんた。"
+      ],
+      "translated_lines": [
+        "灵梦  「话说回来，你啊。"
+      ]
+    },
+    "text-013": {
+      "original_lines": [
+        "　　　山の神様が何か企んでいるみたいだったから",
+        "　　　潜入取材したんじゃなくて？"
+      ],
+      "translated_lines": [
+        "　　　 不是说怀疑山神在实行什么秘密计划",
+        "　　　 才潜入去取材的么？"
+      ]
+    },
+    "text-014": {
+      "original_lines": [
+        "　　　その記事をどうしたのよ」"
+      ],
+      "translated_lines": [
+        "　　　 调查报道哪儿去了」"
+      ]
+    },
+    "text-015": {
+      "original_lines": [
+        "文　「ああ、その事ですか。"
+      ],
+      "translated_lines": [
+        "　文  「啊啊，那件事啊。"
+      ]
+    },
+    "text-016": {
+      "original_lines": [
+        "　　　あれはよく纏まらなかったので没です」"
+      ],
+      "translated_lines": [
+        "　　　 因为归整不好，所以就不采用了」"
+      ]
+    },
+    "text-017": {
+      "original_lines": [
+        "霊夢「ああん？"
+      ],
+      "translated_lines": [
+        "灵梦  「啥？"
+      ]
+    },
+    "text-018": {
+      "original_lines": [
+        "　　　それじゃあ、私が地底に潜った意味が無いじゃん」"
+      ],
+      "translated_lines": [
+        "　　　 这样说来，我潜到地底岂不没有意义了吗」"
+      ]
+    },
+    "text-019": {
+      "original_lines": [
+        "霊夢「で？"
+      ],
+      "translated_lines": [
+        "灵梦  「那么……"
+      ]
+    },
+    "text-020": {
+      "original_lines": [
+        "　　　貴方に核融合の力を与えた神様ってどんな奴だった？」"
+      ],
+      "translated_lines": [
+        "　　　 送给你核聚变之力的神明是什么样的家伙？」"
+      ]
+    },
+    "text-021": {
+      "original_lines": [
+        "空　「もう忘れちゃったなぁ」"
+      ],
+      "translated_lines": [
+        "　空  「已经忘了」"
+      ]
+    },
+    "text-022": {
+      "original_lines": [
+        "霊夢「この鳥頭め。目的について何か言ってなかった？"
+      ],
+      "translated_lines": [
+        "灵梦  「你长的鸟脑袋么。那个神明没有提到他的目的？…"
+      ]
+    },
+    "text-023": {
+      "original_lines": [
+        "　　　って、何で私がこんな事をしないといけないのよ。",
+        "　　　わざわざ地底まで降りて」"
+      ],
+      "translated_lines": [
+        "　　　 话说，为什么我非得做这种事情不可呢。",
+        "　　　 还特地跑来地底」"
+      ]
+    },
+    "text-024": {
+      "original_lines": [
+        "文　「取材は記事にする為に必要な事です。さあさあ」"
+      ],
+      "translated_lines": [
+        "　文  「采访对写报道来说是必须的。继续继续！」"
+      ]
+    },
+    "text-025": {
+      "original_lines": [
+        "霊夢「あんたがちゃんとやらないから私が代わりにやる羽目に",
+        "　　　なっているだけでしょ？」"
+      ],
+      "translated_lines": [
+        "灵梦  「就是因为你没有好好做好你的本分",
+        "　　　 我才落到这种境地的呀」"
+      ]
+    },
+    "text-026": {
+      "original_lines": [
+        "空　「あ、そういえばこの力はあくまで平和的利用の為だとか",
+        "　　　なんとか言ってた様な」"
+      ],
+      "translated_lines": [
+        "　空  「啊。这么说来，那家伙好像提到",
+        "　　　 这个力量到头来还会用在和平目的上什么的」"
+      ]
+    },
+    "text-027": {
+      "original_lines": [
+        "霊夢「平和的利用？」"
+      ],
+      "translated_lines": [
+        "灵梦  「用在和平目的上？」"
+      ]
+    },
+    "text-028": {
+      "original_lines": [
+        "空　「核融合エネルギーはお湯湧かすのに便利だし、",
+        "　　　何よりゴミが出ないからクリーン」"
+      ],
+      "translated_lines": [
+        "　空  「核聚变能用来烧热水很方便",
+        "　　　 更重要的是不会产生废物，相当干净」"
+      ]
+    },
+    "text-029": {
+      "original_lines": [
+        "霊夢「平和的利用って……やっぱりアレよね」"
+      ],
+      "translated_lines": [
+        "灵梦  「用在和平目的上……果然是“那个”才对」"
+      ]
+    },
+    "text-030": {
+      "original_lines": [
+        "文　「アレですか？」"
+      ],
+      "translated_lines": [
+        "　文  「是“那个”吗？」"
+      ]
+    },
+    "text-031": {
+      "original_lines": [
+        "霊夢「やっぱり温泉って事よね。温泉」"
+      ],
+      "translated_lines": [
+        "灵梦  「果然是温泉啊。温泉」"
+      ]
+    },
+    "text-032": {
+      "original_lines": [
+        "空　「温泉も簡単に調節出来るよ。"
+      ],
+      "translated_lines": [
+        "　空  「温泉调节也很方便呢。"
+      ]
+    },
+    "text-033": {
+      "original_lines": [
+        "　　　まあ、ちょっと加減しないとすぐに水蒸気になって",
+        "　　　爆発するけど」"
+      ],
+      "translated_lines": [
+        "　　　 不过，不加注意的话就会立刻",
+        "　　　 化为水蒸气爆发出来的」"
+      ]
+    },
+    "text-034": {
+      "original_lines": [
+        "文　「そこまで行くと温泉の域を超えて火山の様な気も」"
+      ],
+      "translated_lines": [
+        "　文  「如果那样的话就超越温泉成火山了吧」"
+      ]
+    },
+    "text-035": {
+      "original_lines": [
+        "霊夢「これで決まりよ！"
+      ],
+      "translated_lines": [
+        "灵梦  「没错了！"
+      ]
+    },
+    "text-036": {
+      "original_lines": [
+        "　　　山の神様は温泉が欲しくてこいつに力を与えたんだわ」"
+      ],
+      "translated_lines": [
+        "　　　 是山神想要温泉所以给了你这个力量」"
+      ]
+    },
+    "text-037": {
+      "original_lines": [
+        "文　「そうですね。それではそんな内容で新聞にしますか」"
+      ],
+      "translated_lines": [
+        "　文  「我想也是。那就这么写进报纸吧」"
+      ]
+    },
+    "text-038": {
+      "original_lines": [
+        "空　「そんな憶測だけの新聞、"
+      ],
+      "translated_lines": [
+        "　空  「这种凭空揣测的报纸……"
+      ]
+    },
+    "text-039": {
+      "original_lines": [
+        "　　　誰が読むのかなぁ」"
+      ],
+      "translated_lines": [
+        "　　　 会有人读么」"
+      ]
+    },
+    "text-040": {
+      "original_lines": [
+        "　　結局、今回の出来事は『図説！　温泉好きな山の神と間欠泉』",
+        "　　というタイトルで記事が纏められた。"
+      ],
+      "translated_lines": [
+        "　　结果这回的事件被归纳成了『图解！喜欢温泉的山神与间歇泉』",
+        "　　这么一篇报道。"
+      ]
+    },
+    "text-041": {
+      "original_lines": [
+        "　　山の神様と言ったら、今は二人しか思いつかない。"
+      ],
+      "translated_lines": [
+        "　　谈到山神的话，除了那两位以外不作他想。"
+      ]
+    },
+    "text-042": {
+      "original_lines": [
+        "　　蛇（八坂神奈子）と蛙（洩矢諏訪子）である。"
+      ],
+      "translated_lines": [
+        "　　那就是蛇（八坂神奈子）与蛙（洩矢诹访子）。"
+      ]
+    },
+    "text-043": {
+      "original_lines": [
+        "　　この二人の神様が何かを企んでるのだろうか？"
+      ],
+      "translated_lines": [
+        "　　这两位神明到底在图谋着什么呢？"
+      ]
+    },
+    "text-044": {
+      "original_lines": [
+        "　　ほとぼりが冷めたら再び山に向かって見たいと思った。"
+      ],
+      "translated_lines": [
+        "　　她们准备，等到事件平息之后再上一次山，调查一下。"
+      ]
+    },
+    "text-045": {
+      "original_lines": [
+        "　　Ending　No.03　　ニュークリア温泉"
+      ],
+      "translated_lines": [
+        "　　Ending No.03　　Nuclear温泉"
+      ]
+    },
+    "text-046": {
+      "original_lines": [
+        "　　　　　オールクリアおめでとう！　流石だね！"
+      ],
+      "translated_lines": [
+        "　　　恭喜你达成通关！真是厉害！"
+      ]
+    }
+  }
+}

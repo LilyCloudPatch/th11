@@ -1,0 +1,97 @@
+{
+  "schema": "lilypatch.text.v1",
+  "target_id": "th11_100a",
+  "resource": "data/e05.msg",
+  "entries": {
+    "text-000": {
+      "original_lines": [
+        "　　間欠泉。"
+      ],
+      "translated_lines": [
+        "　　间歇泉。"
+      ]
+    },
+    "text-001": {
+      "original_lines": [
+        "　　この膨大な量の水をお湯に変えるエネルギー。"
+      ],
+      "translated_lines": [
+        "　　可以把大量的水烧开的能源。"
+      ]
+    },
+    "text-002": {
+      "original_lines": [
+        "　　それが河童の言っていたエネルギーなのだろうか。"
+      ],
+      "translated_lines": [
+        "　　这就是河童所说的能源么。"
+      ]
+    },
+    "text-003": {
+      "original_lines": [
+        "魔理沙「ふむ、確かに相当なエネルギー量だな。"
+      ],
+      "translated_lines": [
+        "魔理沙  「嗯，的确是大量的能源呢。"
+      ]
+    },
+    "text-004": {
+      "original_lines": [
+        "　　　　ここから見ると山の高さぐらいあるように見えるぜ。"
+      ],
+      "translated_lines": [
+        "　　　　 从这里看过去，间歇泉喷得好似跟山一样高。"
+      ]
+    },
+    "text-005": {
+      "original_lines": [
+        "　　　　これは絶対に手に入れないと……"
+      ],
+      "translated_lines": [
+        "　　　　 这能量我一定要弄到手……"
+      ]
+    },
+    "text-006": {
+      "original_lines": [
+        "　　　　しかし、にとりが本当に分けてくれるのかなぁ」"
+      ],
+      "translated_lines": [
+        "　　　　 但是，荷取真的会愿意分给我一杯羹吗」"
+      ]
+    },
+    "text-007": {
+      "original_lines": [
+        "　　魔理沙は、妖怪に無理矢理地底に行かされたのだが、",
+        "　　今度は自分からも積極的に潜入して見ようかと思った。"
+      ],
+      "translated_lines": [
+        "　　魔理沙曾经被妖怪唆使，被迫前往地底世界",
+        "　　她考虑这一次自己也要积极地潜入地底。"
+      ]
+    },
+    "text-008": {
+      "original_lines": [
+        "　"
+      ],
+      "translated_lines": [
+        "　　"
+      ]
+    },
+    "text-009": {
+      "original_lines": [
+        "　　Ending　No.12　　究極の湯沸かし器"
+      ],
+      "translated_lines": [
+        "　　Ending No.12　　究极的烧开水器"
+      ]
+    },
+    "text-010": {
+      "original_lines": [
+        "　　コンティニューしないでクリアを目指そう！"
+      ],
+      "translated_lines": [
+        "　　以不续关通关为目标努力吧！"
+      ]
+    }
+  }
+}

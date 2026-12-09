@@ -1,0 +1,610 @@
+{
+  "schema": "lilypatch.text.v1",
+  "target_id": "th11_100a",
+  "resource": "data/st07_00a.msg",
+  "entries": {
+    "text-000": {
+      "original_lines": [
+        "何処に居るのかしら、あの馬鹿"
+      ],
+      "translated_lines": [
+        "跑哪儿去了啊，那个混蛋"
+      ]
+    },
+    "text-001": {
+      "original_lines": [
+        "紫（神様を馬鹿呼ばわりしていいの？",
+        "　　いいわよね）"
+      ],
+      "translated_lines": [
+        "紫 (管神明叫混蛋，这样好吗？",
+        "　  其实挺好的吧)"
+      ]
+    },
+    "text-002": {
+      "original_lines": [
+        "あの地獄鴉の言う事が本当なら、今回の一連の",
+        "騒動は神奈子の仕業に決まっているわ"
+      ],
+      "translated_lines": [
+        "如果那只地狱鸦没说谎的话，这次一连串的骚动",
+        "全部都是神奈子搞的鬼"
+      ]
+    },
+    "text-003": {
+      "original_lines": [
+        "地底進出でも企んでいたのかしら？"
+      ],
+      "translated_lines": [
+        "难道她打算在地底扩张势力吗？"
+      ]
+    },
+    "text-004": {
+      "original_lines": [
+        "あ、丁度良いところに巫女を見つけたわ"
+      ],
+      "translated_lines": [
+        "啊，正好，巫女发现"
+      ]
+    },
+    "text-005": {
+      "original_lines": [
+        "ここの神様が何処に行ったのか知らない？"
+      ],
+      "translated_lines": [
+        "请问你知道这个神社的神明去哪里了吗？"
+      ]
+    },
+    "text-006": {
+      "original_lines": [
+        "おん？",
+        "私も捜していた所よ"
+      ],
+      "translated_lines": [
+        "哦？",
+        "我也正在找呢"
+      ]
+    },
+    "text-007": {
+      "original_lines": [
+        "え？　神社の巫女さんが神様を捜している",
+        "なんて滑稽だわ"
+      ],
+      "translated_lines": [
+        "诶？神社的巫女还要找神明？",
+        "真滑稽"
+      ]
+    },
+    "text-008": {
+      "original_lines": [
+        "本当は隠してるんでしょ？"
+      ],
+      "translated_lines": [
+        "其实是你把她藏起来了吧？"
+      ]
+    },
+    "text-009": {
+      "original_lines": [
+        "あんた、誰？"
+      ],
+      "translated_lines": [
+        "你是谁？"
+      ]
+    },
+    "text-010": {
+      "original_lines": [
+        "私は古明地こいし",
+        "しがない参拝客よ"
+      ],
+      "translated_lines": [
+        "我是古明地恋",
+        "只是个微不足道的参拜客哦"
+      ]
+    },
+    "text-011": {
+      "original_lines": [
+        "わざわざ地底から出てきたってのに",
+        "神様が見つからないなんて……"
+      ],
+      "translated_lines": [
+        "专程从地底来一趟结果却见不到神明……"
+      ]
+    },
+    "text-012": {
+      "original_lines": [
+        "こめいじ……？",
+        "どっかで聞いた事があるような"
+      ],
+      "translated_lines": [
+        "古明地……？",
+        "好像在哪里听说过"
+      ]
+    },
+    "text-013": {
+      "original_lines": [
+        "紫（ほら、地霊殿で聞いたんじゃ無い？）"
+      ],
+      "translated_lines": [
+        "紫 (忘记了？不就是在地灵殿听到的嘛)"
+      ]
+    },
+    "text-014": {
+      "original_lines": [
+        "貴方、地霊殿を知っているの！？"
+      ],
+      "translated_lines": [
+        "你知道地灵殿？"
+      ]
+    },
+    "text-015": {
+      "original_lines": [
+        "最近行ったわ"
+      ],
+      "translated_lines": [
+        "最近去过一次"
+      ]
+    },
+    "text-016": {
+      "original_lines": [
+        "もしかして……貴方"
+      ],
+      "translated_lines": [
+        "难道说……你"
+      ]
+    },
+    "text-017": {
+      "original_lines": [
+        "お姉ちゃんが言ってた地上の人間？"
+      ],
+      "translated_lines": [
+        "就是姐姐提到的那个地上的人类？"
+      ]
+    },
+    "text-018": {
+      "original_lines": [
+        "嫌な予感がするよー！",
+        "もりもりと"
+      ],
+      "translated_lines": [
+        "我有不好的预感呀—！",
+        "一股一股的"
+      ]
+    },
+    "text-019": {
+      "original_lines": [
+        "お姉ちゃんが中々腕が立つけど凶暴で",
+        "頭の中が空っぽの巫女にやられたって"
+      ],
+      "translated_lines": [
+        "姐姐说她被一位蛮厉害却粗暴而",
+        "无脑的巫女打败了"
+      ]
+    },
+    "text-020": {
+      "original_lines": [
+        "さとりの妹さんね",
+        "あんたももしや……考えてる事を……"
+      ],
+      "translated_lines": [
+        "原来是觉的妹妹呢，",
+        "你不会也能……把别人的心思……"
+      ]
+    },
+    "text-021": {
+      "original_lines": [
+        "心の事？"
+      ],
+      "translated_lines": [
+        "心中的事？"
+      ]
+    },
+    "text-022": {
+      "original_lines": [
+        "私は閉ざしちゃったわ",
+        "覚りの瞳"
+      ],
+      "translated_lines": [
+        "我闭上了哦 ",
+        "觉之瞳"
+      ]
+    },
+    "text-023": {
+      "original_lines": [
+        "人の心なんて見ても落ち込むだけで",
+        "良い事なんて何一つ無いもん"
+      ],
+      "translated_lines": [
+        "即使去看别人的内心，也只会沮丧罢了 ",
+        "不会发生任何好事的"
+      ]
+    },
+    "text-024": {
+      "original_lines": [
+        "それは良かった"
+      ],
+      "translated_lines": [
+        "那还不错"
+      ]
+    },
+    "text-025": {
+      "original_lines": [
+        "じゃ、神奈子も諏訪子も見つからないし",
+        "私はここら辺で"
+      ],
+      "translated_lines": [
+        "那么，反正也找不到神奈子和诹访子 ",
+        "我便回去吧"
+      ]
+    },
+    "text-026": {
+      "original_lines": [
+        "ちょっと待ってよ！"
+      ],
+      "translated_lines": [
+        "等等嘛！"
+      ]
+    },
+    "text-027": {
+      "original_lines": [
+        "山の神は見つからなかったけど、",
+        "良い人間を見つけたわ"
+      ],
+      "translated_lines": [
+        "虽然见不到山神却发现了",
+        "一个有趣的人类呢"
+      ]
+    },
+    "text-028": {
+      "original_lines": [
+        "私はおくうに神の力を与えた強い者を",
+        "捜していたの"
+      ],
+      "translated_lines": [
+        "我是在寻找那位赐给",
+        "阿空神之力的强者"
+      ]
+    },
+    "text-029": {
+      "original_lines": [
+        "でも、おくうを倒した貴方はもっと強い筈！"
+      ],
+      "translated_lines": [
+        "但是，把阿空打倒的你，显然应该更强才对！"
+      ]
+    },
+    "text-030": {
+      "original_lines": [
+        "お姉ちゃんすら敵わなかった貴方の力",
+        "是非見せて欲しいわー！"
+      ],
+      "translated_lines": [
+        "连姐姐都未能敌过的你的力量",
+        "请务必让我见识一下！"
+      ]
+    },
+    "text-031": {
+      "original_lines": [
+        "さっすがぁ",
+        "貴方、ただもんじゃないわね"
+      ],
+      "translated_lines": [
+        "真不简单，",
+        "你果然不是泛泛之辈呢"
+      ]
+    },
+    "text-032": {
+      "original_lines": [
+        "紫（ほんと、ただもんじゃないわね）"
+      ],
+      "translated_lines": [
+        "紫 (确实，不是泛泛之辈呢)"
+      ]
+    },
+    "text-033": {
+      "original_lines": [
+        "普通の人間のつもりだって"
+      ],
+      "translated_lines": [
+        "我倒自认为是个普通人类啊"
+      ]
+    },
+    "text-034": {
+      "original_lines": [
+        "ところで、何で神様を捜していたの？"
+      ],
+      "translated_lines": [
+        "话说回来，你找神明有什么事呢"
+      ]
+    },
+    "text-035": {
+      "original_lines": [
+        "ほら、お姉ちゃんのおくうは地獄鴉の癖に",
+        "すんごく強くなったでしょ？"
+      ],
+      "translated_lines": [
+        "你看，姐姐的阿空不过是只地狱鸦而已",
+        "却变得非常强吧？"
+      ]
+    },
+    "text-036": {
+      "original_lines": [
+        "聞いたら、山の神に強くして貰ったってさ",
+        "興味あるじゃない？"
+      ],
+      "translated_lines": [
+        "问了一下才知道，是山神把她变强了呀 ",
+        "不免会感兴趣的吧？"
+      ]
+    },
+    "text-037": {
+      "original_lines": [
+        "おや、参拝客が二人も",
+        "今日はごちそうね！"
+      ],
+      "translated_lines": [
+        "哦呀，竟然有两个参拜客呢 ",
+        "今天可要庆祝下了"
+      ]
+    },
+    "text-038": {
+      "original_lines": [
+        "あ、いた。山の神様その２",
+        "何処にいたのよ、捜してたのよ？"
+      ],
+      "translated_lines": [
+        "啊，在嘛。山神2号 ",
+        "跑哪里去了、找了你半天？"
+      ]
+    },
+    "text-039": {
+      "original_lines": [
+        "ちょっと買い出しにね"
+      ],
+      "translated_lines": [
+        "出门买了一点东西"
+      ]
+    },
+    "text-040": {
+      "original_lines": [
+        "あら、もしかして山の神様？",
+        "ちょっとお願い良いかしら？"
+      ],
+      "translated_lines": [
+        "啊呀，难道你就是山神？",
+        "能听一下我的请求吗？"
+      ]
+    },
+    "text-041": {
+      "original_lines": [
+        "霊夢、こいつ誰？"
+      ],
+      "translated_lines": [
+        "灵梦、她是谁?"
+      ]
+    },
+    "text-042": {
+      "original_lines": [
+        "地獄のこいし"
+      ],
+      "translated_lines": [
+        "从地狱来的恋（koishi）"
+      ]
+    },
+    "text-043": {
+      "original_lines": [
+        "へー小石ねぇ……妖怪かと思ったわ",
+        "で、何かしら？"
+      ],
+      "translated_lines": [
+        "哦，小石头（koishi）吗……我还以为是妖怪呢，",
+        "那么，是什么请求呢？"
+      ]
+    },
+    "text-044": {
+      "original_lines": [
+        "うん。私のペットにも何か神様の",
+        "一つでも与えて欲しいわぁ"
+      ],
+      "translated_lines": [
+        "嗯。我想让你给我的宠物",
+        "也喂一个神明"
+      ]
+    },
+    "text-045": {
+      "original_lines": [
+        "……",
+        "どういう事？"
+      ],
+      "translated_lines": [
+        "……",
+        "什么意思？"
+      ]
+    },
+    "text-046": {
+      "original_lines": [
+        "そうそう思い出した",
+        "あんた、地底世界に何かした？"
+      ],
+      "translated_lines": [
+        "对对，我想起来了",
+        "你这家伙，在地底世界玩什么花样？"
+      ]
+    },
+    "text-047": {
+      "original_lines": [
+        "地底……？",
+        "もしかして、山の産業革命計画の事かしら？"
+      ],
+      "translated_lines": [
+        "地底……？",
+        "莫非你指的是山区产业革命计划？"
+      ]
+    },
+    "text-048": {
+      "original_lines": [
+        "産業革命計画？？"
+      ],
+      "translated_lines": [
+        "产业革命计划？？"
+      ]
+    },
+    "text-049": {
+      "original_lines": [
+        "この間、河童の工場を見学してね",
+        "外の世界に比べて相当遅れてたからねぇ"
+      ],
+      "translated_lines": [
+        "前段时间，到河童的工厂视察了一回",
+        "跟外面世界相比已经大大落后了"
+      ]
+    },
+    "text-050": {
+      "original_lines": [
+        "神奈子が、新しいエネルギー資源があれば、",
+        "革命が起こる筈だって"
+      ],
+      "translated_lines": [
+        "神奈子说，只要开发出新的能源就可以",
+        "掀起产业革命"
+      ]
+    },
+    "text-051": {
+      "original_lines": [
+        "ほら、神奈子は技術革命が好きだから"
+      ],
+      "translated_lines": [
+        "你知道，神奈子最喜欢技术革命了"
+      ]
+    },
+    "text-052": {
+      "original_lines": [
+        "紫（それで、核のエネルギーを得ようと",
+        "　　地底に八咫烏を？）"
+      ],
+      "translated_lines": [
+        "紫 (那么，为了得到核能",
+        "　  而把八咫乌送到了地底？)"
+      ]
+    },
+    "text-053": {
+      "original_lines": [
+        "私は河童に核は危ないんじゃないの？",
+        "って言ったんだけどね"
+      ],
+      "translated_lines": [
+        "我倒是提过，对河童来说核能",
+        "是不是太危险了？"
+      ]
+    },
+    "text-054": {
+      "original_lines": [
+        "それで？",
+        "上手くいったのかしら？"
+      ],
+      "translated_lines": [
+        "结果怎么样？",
+        "进展得顺利吗？"
+      ]
+    },
+    "text-055": {
+      "original_lines": [
+        "あんたらねぇ"
+      ],
+      "translated_lines": [
+        "你们这帮家伙"
+      ]
+    },
+    "text-056": {
+      "original_lines": [
+        "何かするつもりならみんなに言ってから",
+        "行動してよね！"
+      ],
+      "translated_lines": [
+        "做什么事之前要跟大家说清楚了",
+        "然后再行动！"
+      ]
+    },
+    "text-057": {
+      "original_lines": [
+        "その所為で灼熱の地獄まで行かされたんだから！"
+      ],
+      "translated_lines": [
+        "为了这事我可是跑了一趟灼热地狱啊！"
+      ]
+    },
+    "text-058": {
+      "original_lines": [
+        "紫（ふー……霊夢、ご苦労さん",
+        "　　よく頑張りました）"
+      ],
+      "translated_lines": [
+        "紫 (唉—……灵梦，辛苦你了",
+        "　  你做得不错)"
+      ]
+    },
+    "text-059": {
+      "original_lines": [
+        "紫（今回の事件は全容が見えたから",
+        "　　もう休んで良いわ、温泉でも何でも）"
+      ],
+      "translated_lines": [
+        "紫 (这次整个事件已经水落石出了",
+        "　  你可以去休息了，泡个温泉什么的)"
+      ]
+    },
+    "text-060": {
+      "original_lines": [
+        "話まだー？"
+      ],
+      "translated_lines": [
+        "你们还没说完吗？"
+      ]
+    },
+    "text-061": {
+      "original_lines": [
+        "私のペットには恋い焦がれるような陰惨な力の",
+        "神様が欲しいなー"
+      ],
+      "translated_lines": [
+        "喂给我的宠物的最好是拥有像是苦相思之类的悲惨",
+        "力量的神明呐—"
+      ]
+    },
+    "text-062": {
+      "original_lines": [
+        "あんたにそんな神様の力くれてやるもんですか"
+      ],
+      "translated_lines": [
+        "才不会给你这种神明的力量呢"
+      ]
+    },
+    "text-063": {
+      "original_lines": [
+        "あら、この寒い中参拝に来たのですか？"
+      ],
+      "translated_lines": [
+        "啊呀，这么冷的天气也来参拜吗？"
+      ]
+    },
+    "text-064": {
+      "original_lines": [
+        "うふふ",
+        "私もここでの挨拶の仕方を学びました"
+      ],
+      "translated_lines": [
+        "哦呵呵",
+        "我也学会了这里的问候方式"
+      ]
+    },
+    "text-065": {
+      "original_lines": [
+        "この幻想郷では常識に囚われては",
+        "いけないのですね！"
+      ],
+      "translated_lines": [
+        "在这个幻想乡不能",
+        "被常识所束缚！"
+      ]
+    }
+  }
+}

@@ -1,0 +1,382 @@
+{
+  "schema": "lilypatch.text.v1",
+  "target_id": "th11_100a",
+  "resource": "data/e06.msg",
+  "entries": {
+    "text-000": {
+      "original_lines": [
+        "　　博麗神社。"
+      ],
+      "translated_lines": [
+        "　　博丽神社。"
+      ]
+    },
+    "text-001": {
+      "original_lines": [
+        "　　幻想郷の東の境に位置する神社である。"
+      ],
+      "translated_lines": [
+        "　　坐落于幻想乡东部边境的神社。"
+      ]
+    },
+    "text-002": {
+      "original_lines": [
+        "　　境内はすっかり雪に埋もれていた。"
+      ],
+      "translated_lines": [
+        "　　整个神社已经被茫茫白雪所覆盖。"
+      ]
+    },
+    "text-003": {
+      "original_lines": [
+        "　　地底に潜っていた間に降り積もったのだろう。"
+      ],
+      "translated_lines": [
+        "　　应该是在灵梦潜入地底期间积累起来的吧。"
+      ]
+    },
+    "text-004": {
+      "original_lines": [
+        "霊夢「雪かき雪かき雪かきかき……"
+      ],
+      "translated_lines": [
+        "灵梦  「我铲我铲我铲铲铲……"
+      ]
+    },
+    "text-005": {
+      "original_lines": [
+        "　　　ちゃんと歩けるようにしておかないとね。"
+      ],
+      "translated_lines": [
+        "　　　 至少得铲出一条人能走的路才行。"
+      ]
+    },
+    "text-006": {
+      "original_lines": [
+        "　　　もうすぐ年が明けるから参拝客だって来るはずだし」"
+      ],
+      "translated_lines": [
+        "　　　 马上就要过年了，应该会有客人来参拜的」"
+      ]
+    },
+    "text-007": {
+      "original_lines": [
+        "霊夢「……"
+      ],
+      "translated_lines": [
+        "灵梦  「……"
+      ]
+    },
+    "text-008": {
+      "original_lines": [
+        "　　　参拝客だって来てくれるはずだし。"
+      ],
+      "translated_lines": [
+        "　　　 应该会有客人来参拜的。"
+      ]
+    },
+    "text-009": {
+      "original_lines": [
+        "　　　雪の中だって……」"
+      ],
+      "translated_lines": [
+        "　　　 即使下了雪……」"
+      ]
+    },
+    "text-010": {
+      "original_lines": [
+        "霊夢「うーむ。"
+      ],
+      "translated_lines": [
+        "灵梦  「嗯——。"
+      ]
+    },
+    "text-011": {
+      "original_lines": [
+        "　　　地底の鴉は八咫烏の力を飲み込んでいたのね。"
+      ],
+      "translated_lines": [
+        "　　　 地底鸦原来是吞噬了八咫乌的力量呢。"
+      ]
+    },
+    "text-012": {
+      "original_lines": [
+        "　　　あの位強い神様なら信仰も集まりそうだけど……"
+      ],
+      "translated_lines": [
+        "　　　 那么强的神明应该能收集到不少信仰呢……"
+      ]
+    },
+    "text-013": {
+      "original_lines": [
+        "　　　やっぱりうちの神社の神様も何か判りやすい御利益が",
+        "　　　欲しいわね」"
+      ],
+      "translated_lines": [
+        "　　　 果然我家神社的神明也得有点比较体贴明了的恩惠才对」"
+      ]
+    },
+    "text-014": {
+      "original_lines": [
+        "紫　「ハロー」"
+      ],
+      "translated_lines": [
+        "　紫  「哈啰—」"
+      ]
+    },
+    "text-015": {
+      "original_lines": [
+        "霊夢「何よ、気持ち悪い」"
+      ],
+      "translated_lines": [
+        "灵梦  「什么呀，好恶心」"
+      ]
+    },
+    "text-016": {
+      "original_lines": [
+        "紫　「猫捕まえたよ」"
+      ],
+      "translated_lines": [
+        "　紫  「捉到猫了哟」"
+      ]
+    },
+    "text-017": {
+      "original_lines": [
+        "霊夢「肉食の獣は美味しくないわよ」"
+      ],
+      "translated_lines": [
+        "灵梦  「食肉动物不好吃的啦」"
+      ]
+    },
+    "text-018": {
+      "original_lines": [
+        "紫　「あらこの猫、見覚えがない？」"
+      ],
+      "translated_lines": [
+        "　紫  「哎呀，不记得这只猫了吗？」"
+      ]
+    },
+    "text-019": {
+      "original_lines": [
+        "霊夢「うん？"
+      ],
+      "translated_lines": [
+        "灵梦  「嗯？"
+      ]
+    },
+    "text-020": {
+      "original_lines": [
+        "　　　あれ？もしかしてその猫……」"
+      ],
+      "translated_lines": [
+        "　　　 哦？难道这只猫……」"
+      ]
+    },
+    "text-021": {
+      "original_lines": [
+        "紫　「そう、貴方が灼熱地獄跡で戦ったあの猫」"
+      ],
+      "translated_lines": [
+        "　紫  「没错，是你在灼热地狱遗址战过的那只猫」"
+      ]
+    },
+    "text-022": {
+      "original_lines": [
+        "霊夢「どうしたの？　って紫、あれから地下に潜ったの？」"
+      ],
+      "translated_lines": [
+        "灵梦  「它怎么了？ 话说紫你后来去了地下？」"
+      ]
+    },
+    "text-023": {
+      "original_lines": [
+        "紫　「間欠泉の近くで見つけたのよー。",
+        "　　　どういう意味か判る？」"
+      ],
+      "translated_lines": [
+        "　紫  「在间歇泉附近看见的哟。",
+        "　　　 知道这代表什么吗？」"
+      ]
+    },
+    "text-024": {
+      "original_lines": [
+        "霊夢「判らない」"
+      ],
+      "translated_lines": [
+        "灵梦  「不知道」"
+      ]
+    },
+    "text-025": {
+      "original_lines": [
+        "紫　「鈍いわねぇ。",
+        "　　　突然間欠泉が湧いた原因は、あの鴉が暴走していたから。"
+      ],
+      "translated_lines": [
+        "　紫  「真迟钝。",
+        "　　　 间歇泉突然出现的原因是那只暴走鸦。"
+      ]
+    },
+    "text-026": {
+      "original_lines": [
+        "　　　でも、湧いて出てきた怨霊は誰の仕業？」"
+      ],
+      "translated_lines": [
+        "　　　 但是，怨灵涌出是谁干的好事呢？」"
+      ]
+    },
+    "text-027": {
+      "original_lines": [
+        "霊夢「その猫なの？」"
+      ],
+      "translated_lines": [
+        "灵梦  「是因为这只猫吗？」"
+      ]
+    },
+    "text-028": {
+      "original_lines": [
+        "紫　「そうよ。そうに決まってるわ」"
+      ],
+      "translated_lines": [
+        "　紫  「没错。自当如此」"
+      ]
+    },
+    "text-029": {
+      "original_lines": [
+        "霊夢「ふーん。あんたはいつも唐突に物を言うのね。"
+      ],
+      "translated_lines": [
+        "灵梦  「哦。你总是说些突如其来的话呢。"
+      ]
+    },
+    "text-030": {
+      "original_lines": [
+        "　　　よく判らないけど、じゃあその猫を退治すれば万事解決？」"
+      ],
+      "translated_lines": [
+        "　　　 虽然有点搞不明白，也就是说把这只猫降伏就算万事解决？」"
+      ]
+    },
+    "text-031": {
+      "original_lines": [
+        "紫　「そういうことよ。"
+      ],
+      "translated_lines": [
+        "　紫  「就是这样。"
+      ]
+    },
+    "text-032": {
+      "original_lines": [
+        "　　　そこで、霊夢」"
+      ],
+      "translated_lines": [
+        "　　　 那么，灵梦」"
+      ]
+    },
+    "text-033": {
+      "original_lines": [
+        "紫　「貴方ならどう退治する？」"
+      ],
+      "translated_lines": [
+        "　紫  「你准备怎么降伏它？」"
+      ]
+    },
+    "text-034": {
+      "original_lines": [
+        "霊夢「美味しくないからなー」"
+      ],
+      "translated_lines": [
+        "灵梦  「又不好吃……」"
+      ]
+    },
+    "text-035": {
+      "original_lines": [
+        "紫　「そんなんだから神社に参拝客が来ないのよ。"
+      ],
+      "translated_lines": [
+        "　紫  「你总这个样子，所以才不会有人来参拜的哟。"
+      ]
+    },
+    "text-036": {
+      "original_lines": [
+        "　　　神社で飼って客寄せしてみたら？」"
+      ],
+      "translated_lines": [
+        "　　　 养在神社里招揽客人怎么样？」"
+      ]
+    },
+    "text-037": {
+      "original_lines": [
+        "霊夢「それって、人が集まっても参拝に来たって言えるのかな」"
+      ],
+      "translated_lines": [
+        "灵梦  「那样即便是有人来，能称之为来参拜么」"
+      ]
+    },
+    "text-038": {
+      "original_lines": [
+        "　　間欠泉の近くで捕まえられた猫――お燐は、監視も兼ねて",
+        "　　神社で飼われる事となった。"
+      ],
+      "translated_lines": [
+        "　　在间歇泉附近捉到的猫——阿燐",
+        "　　被饲养于神社中，顺带算是监视。"
+      ]
+    },
+    "text-039": {
+      "original_lines": [
+        "　　といっても、さとりのペットでもあるので、地上に来た時に",
+        "　　餌を与える程度だったが。"
+      ],
+      "translated_lines": [
+        "　　虽说如此，因为她也是觉的宠物",
+        "　　所以仅仅是在她来到地面时喂食的程度。"
+      ]
+    },
+    "text-040": {
+      "original_lines": [
+        "　　お燐は、仲間であった地獄鴉の異変を地上の妖怪にそれとなく",
+        "　　知らせる為に間欠泉に怨霊を混ぜたのだという。"
+      ],
+      "translated_lines": [
+        "　　阿燐是为了暗中向地上的妖怪传达朋友地狱鸦的异变",
+        "　　而在间歇泉里混入了怨灵。"
+      ]
+    },
+    "text-041": {
+      "original_lines": [
+        "　　悪気は無いと判り、紫も霊夢も特に罰を与える事は無かった。"
+      ],
+      "translated_lines": [
+        "　　知道她并无恶意后，紫和灵梦都没有对她进行什么惩罚。"
+      ]
+    },
+    "text-042": {
+      "original_lines": [
+        "　　だが、お燐が地上に現れてから暫くして、人間の死体が失踪",
+        "　　する事件が多発し、妖怪火車の噂が里に広まったのは言うま",
+        "　　でもない。"
+      ],
+      "translated_lines": [
+        "　　不过，阿燐开始在地上出现后不久",
+        "　　人类尸体失踪的案件频频发生",
+        "　　『妖怪火车』的传闻在村子中传开了自不必说。"
+      ]
+    },
+    "text-043": {
+      "original_lines": [
+        "　　Ending　No.01　　地獄の猫"
+      ],
+      "translated_lines": [
+        "　　Ending No.01　　地狱之猫"
+      ]
+    },
+    "text-044": {
+      "original_lines": [
+        "　　　　　オールクリアおめでとう！　流石だね！"
+      ],
+      "translated_lines": [
+        "　　　恭喜你达成通关！真是厉害！"
+      ]
+    }
+  }
+}

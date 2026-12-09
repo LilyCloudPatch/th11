@@ -1,0 +1,347 @@
+{
+  "schema": "lilypatch.text.v1",
+  "target_id": "th11_100a",
+  "resource": "data/st05_01b.msg",
+  "entries": {
+    "text-000": {
+      "original_lines": [
+        "中庭って暑いもんなんだなー"
+      ],
+      "translated_lines": [
+        "中庭还真是个很热的地方啊——"
+      ]
+    },
+    "text-001": {
+      "original_lines": [
+        "パチェ（中庭だから暑いって訳じゃない）"
+      ],
+      "translated_lines": [
+        "帕琪 (不是因为是中庭所以就很热)"
+      ]
+    },
+    "text-002": {
+      "original_lines": [
+        "パチェ（貴方が厚着だから暑いのよ）"
+      ],
+      "translated_lines": [
+        "帕琪 (而是因为你穿得太厚啦)"
+      ]
+    },
+    "text-003": {
+      "original_lines": [
+        "確かに厚着してるな",
+        "冬だからこのぐらいは当たり前なんだが"
+      ],
+      "translated_lines": [
+        "确实穿得厚",
+        "现在是冬天嘛，这是当然的"
+      ]
+    },
+    "text-004": {
+      "original_lines": [
+        "……猫だぜ"
+      ],
+      "translated_lines": [
+        "……是猫耶"
+      ]
+    },
+    "text-005": {
+      "original_lines": [
+        "猫に好かれるようになったのか？"
+      ],
+      "translated_lines": [
+        "我难道变得讨猫喜欢了吗？"
+      ]
+    },
+    "text-006": {
+      "original_lines": [
+        "パチェ（……地獄に炎に黒い猫。不吉な）"
+      ],
+      "translated_lines": [
+        "帕琪 (……地狱、火，还有黑猫。真不吉利)"
+      ]
+    },
+    "text-007": {
+      "original_lines": [
+        "　"
+      ],
+      "translated_lines": [
+        "　　"
+      ]
+    },
+    "text-008": {
+      "original_lines": [
+        "じゃじゃーん"
+      ],
+      "translated_lines": [
+        "锵锵～～"
+      ]
+    },
+    "text-009": {
+      "original_lines": [
+        "お姉さん、やーるねー",
+        "ほれぼれする強さだね！"
+      ],
+      "translated_lines": [
+        "大姐，真—有你的",
+        "强得让人神往呢！"
+      ]
+    },
+    "text-010": {
+      "original_lines": [
+        "なんと！",
+        "猫が人になったぜ"
+      ],
+      "translated_lines": [
+        "什么!",
+        "猫变成人了"
+      ]
+    },
+    "text-011": {
+      "original_lines": [
+        "パチェ（猫と人……誤差の範囲ね）"
+      ],
+      "translated_lines": [
+        "帕琪 (猫和人……误差范围内呢)"
+      ]
+    },
+    "text-012": {
+      "original_lines": [
+        "そうそうお姉さん、間欠泉を調べてるんだって？",
+        "さっき聞いていたよ！"
+      ],
+      "translated_lines": [
+        "对了对了，大姐，你在调查间歇泉的事情吧？",
+        "咱刚才听到了！"
+      ]
+    },
+    "text-013": {
+      "original_lines": [
+        "止めときな止めときな",
+        "間欠泉は最悪の鳥に会わなきゃいけない"
+      ],
+      "translated_lines": [
+        "你还是放弃吧",
+        "说到间歇泉你必须要和一只最可怕的鸟见面哟"
+      ]
+    },
+    "text-014": {
+      "original_lines": [
+        "触れただけで溶解し",
+        "目を見たら狂う"
+      ],
+      "translated_lines": [
+        "一碰到她你就会化成水",
+        "看上她一眼你就会发狂"
+      ]
+    },
+    "text-015": {
+      "original_lines": [
+        "そもそも眩しすぎて何にも見えないかな"
+      ],
+      "translated_lines": [
+        "其实因为太刺眼了，估计什么也看不见"
+      ]
+    },
+    "text-016": {
+      "original_lines": [
+        "だってさパチュリー",
+        "どうする？"
+      ],
+      "translated_lines": [
+        "听见了吧，帕秋莉",
+        "怎么办？"
+      ]
+    },
+    "text-017": {
+      "original_lines": [
+        "パチェ（行くしかないでしょ？",
+        "　　　　そいつの元に）"
+      ],
+      "translated_lines": [
+        "帕琪 (只好去一趟吧？",
+        "　　  到那家伙那里)"
+      ]
+    },
+    "text-018": {
+      "original_lines": [
+        "パチェ（間欠泉は止めないと",
+        "　　　　もっと大変な事になるんだから）"
+      ],
+      "translated_lines": [
+        "帕琪 (如果不阻止间歇泉",
+        "　　  会有更麻烦的事发生)"
+      ]
+    },
+    "text-019": {
+      "original_lines": [
+        "しょうがないなー",
+        "お前は地上で見てるだけだろうけど"
+      ],
+      "translated_lines": [
+        "那没办法了呀——",
+        "你倒是在地面上只看不做呢"
+      ]
+    },
+    "text-020": {
+      "original_lines": [
+        "こっちは暑いんだからな"
+      ],
+      "translated_lines": [
+        "这边可是很热啊"
+      ]
+    },
+    "text-021": {
+      "original_lines": [
+        "パチェ（見てるだけじゃないよ",
+        "　　　　紅茶を飲みながら見ている）"
+      ],
+      "translated_lines": [
+        "帕琪 (我可没有只是在看",
+        "　　  是一边喝红茶一边看)"
+      ]
+    },
+    "text-022": {
+      "original_lines": [
+        "お姉さん、この先に行くのかい？",
+        "それとも行かないのかい？"
+      ],
+      "translated_lines": [
+        "大姐，还想往前走么？",
+        "还是说不再往前走了呢？"
+      ]
+    },
+    "text-023": {
+      "original_lines": [
+        "行きたくない！"
+      ],
+      "translated_lines": [
+        "不再往前走了！"
+      ]
+    },
+    "text-024": {
+      "original_lines": [
+        "ほう、生きたくないって？",
+        "そりゃ嬉しいねぇ！"
+      ],
+      "translated_lines": [
+        "哦，那么你的人生就到此了？",
+        "真是太好了！"
+      ]
+    },
+    "text-025": {
+      "original_lines": [
+        "お姉さんの強い死体、魂",
+        "あたいがじっくり運んであげる！"
+      ],
+      "translated_lines": [
+        "大姐的强大尸体，还有灵魂",
+        "就由咱来慢慢搬运！"
+      ]
+    },
+    "text-026": {
+      "original_lines": [
+        "くー、お姉さん本当にやるねぇ",
+        "あたい、いたく感動したよ！"
+      ],
+      "translated_lines": [
+        "咳咳—大姐还真强呢",
+        "咱可是相当的感动啊"
+      ]
+    },
+    "text-027": {
+      "original_lines": [
+        "パチェ（魔理沙",
+        "　　　　この先に行かないの？）"
+      ],
+      "translated_lines": [
+        "帕琪 (魔理沙",
+        "　　  你不往前走了？)"
+      ]
+    },
+    "text-028": {
+      "original_lines": [
+        "パチェ（散々人の家から本を",
+        "　　　　盗っておいて）"
+      ],
+      "translated_lines": [
+        "帕琪 (明明从我家",
+        "　　  偷了那么多书)"
+      ]
+    },
+    "text-029": {
+      "original_lines": [
+        "しょうがないなー",
+        "今回だけは行ってやるよ"
+      ],
+      "translated_lines": [
+        "真拿你没办法—",
+        "下不为例哦"
+      ]
+    },
+    "text-030": {
+      "original_lines": [
+        "で、間欠泉？",
+        "そいつを止めるにはどうすればいい？"
+      ],
+      "translated_lines": [
+        "那么，间歇泉？",
+        "要怎么做才能让它停下来？"
+      ]
+    },
+    "text-031": {
+      "original_lines": [
+        "行くんだね行くんだね！",
+        "もう止めやしないよ"
+      ],
+      "translated_lines": [
+        "你要去么你要去吧！",
+        "咱不会再阻止你了"
+      ]
+    },
+    "text-032": {
+      "original_lines": [
+        "あー嬉しいねぇ"
+      ],
+      "translated_lines": [
+        "啊—，真让人高兴"
+      ]
+    },
+    "text-033": {
+      "original_lines": [
+        "お姉さんみたいに強い死体が",
+        "あいつにやっつけられてしまうなんて"
+      ],
+      "translated_lines": [
+        "像大姐这么强的尸体",
+        "会被那家伙给干掉"
+      ]
+    },
+    "text-034": {
+      "original_lines": [
+        "生きてるけどな"
+      ],
+      "translated_lines": [
+        "我还活着咧"
+      ]
+    },
+    "text-035": {
+      "original_lines": [
+        "パチェ（調べたわ",
+        "　　　　こいつは火車という妖怪で……）"
+      ],
+      "translated_lines": [
+        "帕琪 (查到了",
+        "　　  这家伙是被称作火车的妖怪……)"
+      ]
+    },
+    "text-036": {
+      "original_lines": [
+        "だから、倒した後の妖怪の情報は要らないぜ"
+      ],
+      "translated_lines": [
+        "所以说，不需要打败了的妖怪的情报啦"
+      ]
+    }
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "schema": "lilypatch.text.v1",
+  "target_id": "th11_100a",
+  "resource": "data/st01_01c.msg",
+  "entries": {
+    "text-000": {
+      "original_lines": [
+        "洞窟の中なのに風が凄いぜ"
+      ],
+      "translated_lines": [
+        "明明是洞里风却好大啊"
+      ]
+    },
+    "text-001": {
+      "original_lines": [
+        "？？？（……おーい、聞こえるかねぇ）"
+      ],
+      "translated_lines": [
+        "？？？ (……喂～，听得见么)"
+      ]
+    },
+    "text-002": {
+      "original_lines": [
+        "……聞こえていないかもしれない"
+      ],
+      "translated_lines": [
+        "……或许没听到吧"
+      ]
+    },
+    "text-003": {
+      "original_lines": [
+        "にとり（……聞こえているな、私よ）"
+      ],
+      "translated_lines": [
+        "荷取 (……能听到嘛，是我哦)"
+      ]
+    },
+    "text-004": {
+      "original_lines": [
+        "姿が見えないのに私とだけ言われても判らん"
+      ],
+      "translated_lines": [
+        "又看不见你，只说我怎么知道是谁啊"
+      ]
+    },
+    "text-005": {
+      "original_lines": [
+        "おお？",
+        "人間とは珍しい"
+      ],
+      "translated_lines": [
+        "哦哦？",
+        "这里有人类还真是少见呢"
+      ]
+    },
+    "text-006": {
+      "original_lines": [
+        "やっぱり地底のお祭りが目当てなの？",
+        "そんな顔しているし"
+      ],
+      "translated_lines": [
+        "果然是准备去地底的祭典吗？",
+        "都写在脸上了"
+      ]
+    },
+    "text-007": {
+      "original_lines": [
+        "にとり（出た！　蜘蛛だよ、土蜘蛛だよ）"
+      ],
+      "translated_lines": [
+        "荷取 (出现了！蜘蛛耶，土蜘蛛耶)"
+      ]
+    },
+    "text-008": {
+      "original_lines": [
+        "蜘蛛……？",
+        "そうか？"
+      ],
+      "translated_lines": [
+        "蜘蛛……？",
+        "是吗？"
+      ]
+    },
+    "text-009": {
+      "original_lines": [
+        "一発でばれちゃったみたいね"
+      ],
+      "translated_lines": [
+        "一下子就暴露了呢"
+      ]
+    },
+    "text-010": {
+      "original_lines": [
+        "折角、久しぶりの獲物だと思ったのに"
+      ],
+      "translated_lines": [
+        "难得遇到的猎物呢，真可惜"
+      ]
+    },
+    "text-011": {
+      "original_lines": [
+        "あんた、ただ者じゃないね"
+      ],
+      "translated_lines": [
+        "你，不是一般的家伙呢"
+      ]
+    },
+    "text-012": {
+      "original_lines": [
+        "にとり（やい土蜘蛛！　これからお前を",
+        "　　　　ぎったんぎたんにしてやる！）"
+      ],
+      "translated_lines": [
+        "荷取 (喂土蜘蛛！现在",
+        "　　  就要把你砍成一段段了哟！)"
+      ]
+    },
+    "text-013": {
+      "original_lines": [
+        "面白い人間ね",
+        "気に入ったよ、相手をしてやる！"
+      ],
+      "translated_lines": [
+        "有趣的人类",
+        "我对你很感兴趣，做我的对手吧！"
+      ]
+    },
+    "text-014": {
+      "original_lines": [
+        "にとり（はいどうぞ",
+        "　　　　頑張って）"
+      ],
+      "translated_lines": [
+        "荷取 (后面就交给你了",
+        "　　  加油哟)"
+      ]
+    },
+    "text-015": {
+      "original_lines": [
+        "おいおい"
+      ],
+      "translated_lines": [
+        "喂喂"
+      ]
+    },
+    "text-016": {
+      "original_lines": [
+        "|45,7,けしか",
+        "お前が嗾けるから無用な争い事を",
+        "してしまったじゃないか"
+      ],
+      "translated_lines": [
+        "都因为你去挑衅她",
+        "结果引起了无用的争端"
+      ]
+    },
+    "text-017": {
+      "original_lines": [
+        "にとり（だって、彼奴ら",
+        "　　　　いつも河を汚すんだもん）"
+      ],
+      "translated_lines": [
+        "荷取 (但是，那些家伙老是",
+        "　　  搞脏河水啊)"
+      ]
+    },
+    "text-018": {
+      "original_lines": [
+        "先が思いやられるぜ"
+      ],
+      "translated_lines": [
+        "看来这趟旅行前途多舛呢"
+      ]
+    }
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "schema": "lilypatch.text.v1",
+  "target_id": "th11_100a",
+  "resource": "data/st01_00a.msg",
+  "entries": {
+    "text-000": {
+      "original_lines": [
+        "何でこんなじめじめした所に来なきゃ",
+        "いけないの？"
+      ],
+      "translated_lines": [
+        "为什么本姑娘非得跑到",
+        "这种阴暗潮湿的地方来啊？"
+      ]
+    },
+    "text-001": {
+      "original_lines": [
+        "？？？（……霊夢。聞こえるかしら？……）"
+      ],
+      "translated_lines": [
+        "？？？ (……灵梦。听得到吗？……)"
+      ]
+    },
+    "text-002": {
+      "original_lines": [
+        "うぇ？",
+        "ついに幻聴が"
+      ],
+      "translated_lines": [
+        "呜诶？",
+        "终于开始产生幻听了吗？"
+      ]
+    },
+    "text-003": {
+      "original_lines": [
+        "紫（……陰陽玉を通じて会話が",
+        "　　出来るようにしておいたわ）"
+      ],
+      "translated_lines": [
+        "紫 (……我做了些准备",
+        "　  让我们可以通过阴阳玉通话)"
+      ]
+    },
+    "text-004": {
+      "original_lines": [
+        "紫（貴方がサボらない様に）"
+      ],
+      "translated_lines": [
+        "紫 (便于防止你偷懒)"
+      ]
+    },
+    "text-005": {
+      "original_lines": [
+        "知るかい"
+      ],
+      "translated_lines": [
+        "知道啦"
+      ]
+    },
+    "text-006": {
+      "original_lines": [
+        "大体、こんな暗くてサボりようのない",
+        "洞窟に送り込んでおいて"
+      ],
+      "translated_lines": [
+        "再说了，是你随便把人送进这种",
+        "阴暗而没得偷懒的洞窟里来的吧，真是的"
+      ]
+    },
+    "text-007": {
+      "original_lines": [
+        "おお？",
+        "人間とは珍しいねぇ"
+      ],
+      "translated_lines": [
+        "哦哦？",
+        "这里有人类还真是少见呢"
+      ]
+    },
+    "text-008": {
+      "original_lines": [
+        "地底に遊びに来たのかい？",
+        "あそこは今お祭り騒ぎよ"
+      ],
+      "translated_lines": [
+        "是去地底玩的么？",
+        "那边现在正在举办祭典，很热闹哦"
+      ]
+    },
+    "text-009": {
+      "original_lines": [
+        "誰も拒みゃしないから楽しんでおいき"
+      ],
+      "translated_lines": [
+        "来者不拒，所以好好玩吧"
+      ]
+    },
+    "text-010": {
+      "original_lines": [
+        "紫（……霊夢）"
+      ],
+      "translated_lines": [
+        "紫 (……灵梦)"
+      ]
+    },
+    "text-011": {
+      "original_lines": [
+        "紫（敵よ、霊夢。倒しなさい）"
+      ],
+      "translated_lines": [
+        "紫 (是敌人哦，灵梦。打倒她)"
+      ]
+    },
+    "text-012": {
+      "original_lines": [
+        "敵かなぁ"
+      ],
+      "translated_lines": [
+        "是敌人么"
+      ]
+    },
+    "text-013": {
+      "original_lines": [
+        "あらあら大歓迎よ"
+      ],
+      "translated_lines": [
+        "怎么了怎么了，这里很欢迎你们哟"
+      ]
+    },
+    "text-014": {
+      "original_lines": [
+        "敵かどうかというとそんなでも",
+        "ない気がするけど……"
+      ],
+      "translated_lines": [
+        "虽然没有感觉出",
+        "是不是敌人……"
+      ]
+    },
+    "text-015": {
+      "original_lines": [
+        "倒す事には変わりはない"
+      ],
+      "translated_lines": [
+        "不过要推倒这件事是肯定的啦"
+      ]
+    },
+    "text-016": {
+      "original_lines": [
+        "お、独り言の多い人間め",
+        "地下に落とされた妖怪達の力を見たいのね"
+      ],
+      "translated_lines": [
+        "喔，自说自话个不停的人类",
+        "看来是想见识下坠入地底的妖怪们的力量呢"
+      ]
+    },
+    "text-017": {
+      "original_lines": [
+        "独り言が多いってさ"
+      ],
+      "translated_lines": [
+        "说我自说自话个不停呢"
+      ]
+    },
+    "text-018": {
+      "original_lines": [
+        "紫（疲れているんじゃない？）"
+      ],
+      "translated_lines": [
+        "紫 (应该是累了吧？)"
+      ]
+    },
+    "text-019": {
+      "original_lines": [
+        "はあ、疲れるに決まってるじゃない",
+        "余り乗り気じゃないし"
+      ],
+      "translated_lines": [
+        "唉，当然是有够累的啦",
+        "原本也不是很感兴趣"
+      ]
+    }
+  }
+}

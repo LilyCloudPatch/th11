@@ -1,0 +1,89 @@
+{
+  "schema": "lilypatch.text.v1",
+  "target_id": "th11_100a",
+  "resource": "data/e03.msg",
+  "entries": {
+    "text-000": {
+      "original_lines": [
+        "　　間欠泉。"
+      ],
+      "translated_lines": [
+        "　　间歇泉。"
+      ]
+    },
+    "text-001": {
+      "original_lines": [
+        "　　良く見ると、幽霊のような何かがうようよしている。"
+      ],
+      "translated_lines": [
+        "　　如果仔细观察，可以看见一些像幽灵一样的东西在蠕动。"
+      ]
+    },
+    "text-002": {
+      "original_lines": [
+        "　　これが怨霊だろうか？"
+      ],
+      "translated_lines": [
+        "　　这便是怨灵吗？"
+      ]
+    },
+    "text-003": {
+      "original_lines": [
+        "魔理沙「うーむ。",
+        "　　　　確かにここら辺にいる奴らは幽霊じゃないかもなぁ。"
+      ],
+      "translated_lines": [
+        "魔理沙  「唔～",
+        "　　　　 这些家伙看起来的确不是幽灵呢。"
+      ]
+    },
+    "text-004": {
+      "original_lines": [
+        "　　　　何が違うかというとよく判らんが」"
+      ],
+      "translated_lines": [
+        "　　　　 不过，要说哪里有不同，也搞不清楚呢」"
+      ]
+    },
+    "text-005": {
+      "original_lines": [
+        "　　取り敢えず、幽霊と怨霊の違いを見つけようとしたが、"
+      ],
+      "translated_lines": [
+        "　　魔理沙本来想先研究一下幽灵与怨灵的区别"
+      ]
+    },
+    "text-006": {
+      "original_lines": [
+        "　　アリスに後回しにさせられた。"
+      ],
+      "translated_lines": [
+        "　　但是却被爱丽丝止住了。"
+      ]
+    },
+    "text-007": {
+      "original_lines": [
+        "　　まずはこいつらが湧いて出てくるのを阻止してからだろう。"
+      ],
+      "translated_lines": [
+        "　　首要任务是阻止这些家伙涌出地面。"
+      ]
+    },
+    "text-008": {
+      "original_lines": [
+        "　　Ending　No.10　　研究は暇な時にね"
+      ],
+      "translated_lines": [
+        "　　Ending No.10　　研究要选在空闲的时候做"
+      ]
+    },
+    "text-009": {
+      "original_lines": [
+        "　　コンティニューしないでクリアを目指そう！"
+      ],
+      "translated_lines": [
+        "　　以不续关通关为目标努力吧！"
+      ]
+    }
+  }
+}

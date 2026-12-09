@@ -1,0 +1,187 @@
+{
+  "schema": "lilypatch.text.v1",
+  "target_id": "th11_100a",
+  "resource": "data/st02_01a.msg",
+  "entries": {
+    "text-000": {
+      "original_lines": [
+        "いま、地下何階だ？"
+      ],
+      "translated_lines": [
+        "现在，到地下几层了？"
+      ]
+    },
+    "text-001": {
+      "original_lines": [
+        "アリス（洞窟に階数は無いでしょ？）"
+      ],
+      "translated_lines": [
+        "爱丽丝 (洞窟里没有所谓层数才对吧？)"
+      ]
+    },
+    "text-002": {
+      "original_lines": [
+        "そうか？　ダンジョンってもんは",
+        "階数があるもんだと思ってたぜ"
+      ],
+      "translated_lines": [
+        "这样吗？我还以为所谓的迷宫",
+        "都是有层数的呢"
+      ]
+    },
+    "text-003": {
+      "original_lines": [
+        "現在、地下６６６階"
+      ],
+      "translated_lines": [
+        "现在是，地下666层"
+      ]
+    },
+    "text-004": {
+      "original_lines": [
+        "逆さ摩天楼の果てまでようこそ"
+      ],
+      "translated_lines": [
+        "欢迎来到反转的摩天楼顶楼"
+      ]
+    },
+    "text-005": {
+      "original_lines": [
+        "ほら、階数があるじゃないか",
+        "大体階数が無いと深さが分かり難いんだよ"
+      ],
+      "translated_lines": [
+        "你看，这不是有层数吗",
+        "再说没有层数的话就很难知道有多深了"
+      ]
+    },
+    "text-006": {
+      "original_lines": [
+        "アリス（降りてきた時間で",
+        "　　　　大体判るでしょうに）"
+      ],
+      "translated_lines": [
+        "爱丽丝 (通过下降的时间",
+        "　　　  不就可以大致判断么)"
+      ]
+    },
+    "text-007": {
+      "original_lines": [
+        "アリス（って、敵が来てるわよ？）"
+      ],
+      "translated_lines": [
+        "爱丽丝 (我说，敌人来了哦？)"
+      ]
+    },
+    "text-008": {
+      "original_lines": [
+        "はいはい、さっさと倒すぜ"
+      ],
+      "translated_lines": [
+        "知道啦知道啦，马上解决掉"
+      ]
+    },
+    "text-009": {
+      "original_lines": [
+        "旧都を目指す独り言の多い人間",
+        "気でも狂ったのか……"
+      ],
+      "translated_lines": [
+        "向着旧都而去，总在自言自语的人类",
+        "是不是疯了啊……"
+      ]
+    },
+    "text-010": {
+      "original_lines": [
+        "そういえば、お前",
+        "さっき会った奴だな？"
+      ],
+      "translated_lines": [
+        "说起来，你",
+        "是不是刚才见过面的那个家伙？"
+      ]
+    },
+    "text-011": {
+      "original_lines": [
+        "ということはこのダンジョンのボスだろ？"
+      ],
+      "translated_lines": [
+        "那么也就是说，你就是这个迷宫的BOSS咯？"
+      ]
+    },
+    "text-012": {
+      "original_lines": [
+        "アリス（ボスね）"
+      ],
+      "translated_lines": [
+        "爱丽丝 (BOSS呗)"
+      ]
+    },
+    "text-013": {
+      "original_lines": [
+        "ゲーム気分で地下に潜るのはお勧めしない"
+      ],
+      "translated_lines": [
+        "我可不推荐你们用玩游戏的态度潜入地下"
+      ]
+    },
+    "text-014": {
+      "original_lines": [
+        "経験値稼ぎのつもりが、",
+        "時間だけ潰れる事になるかもね"
+      ],
+      "translated_lines": [
+        "本来是打算赚点儿经验值",
+        "也许结果却只是浪费时间而已哦"
+      ]
+    },
+    "text-015": {
+      "original_lines": [
+        "時間が潰れたな",
+        "得られた物は少なかった"
+      ],
+      "translated_lines": [
+        "实在是浪费时间",
+        "得到的战利品真够少的"
+      ]
+    },
+    "text-016": {
+      "original_lines": [
+        "アリス（さ、先を急ぐわよ",
+        "　　　　もうすぐ目的地に着くから）"
+      ],
+      "translated_lines": [
+        "爱丽丝 (那么就快走吧",
+        "　　　  马上就要到目的地了)"
+      ]
+    },
+    "text-017": {
+      "original_lines": [
+        "おお？　やっと目的地か……",
+        "って何処へ向っているのか"
+      ],
+      "translated_lines": [
+        "哦哦？终于到目的地了吗……",
+        "等等，目的地到底是哪里啊"
+      ]
+    },
+    "text-018": {
+      "original_lines": [
+        "アリス（封じられた妖怪達の住む旧都に）"
+      ],
+      "translated_lines": [
+        "爱丽丝 (被封印的妖怪们居住的旧都)"
+      ]
+    },
+    "text-019": {
+      "original_lines": [
+        "ふむ",
+        "ダンジョンが短いのは良い事だ"
+      ],
+      "translated_lines": [
+        "唔",
+        "迷宫小倒是好事"
+      ]
+    }
+  }
+}

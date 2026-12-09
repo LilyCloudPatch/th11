@@ -1,0 +1,89 @@
+{
+  "schema": "lilypatch.text.v1",
+  "target_id": "th11_100a",
+  "resource": "data/e04.msg",
+  "entries": {
+    "text-000": {
+      "original_lines": [
+        "　　間欠泉。"
+      ],
+      "translated_lines": [
+        "　　间歇泉。"
+      ]
+    },
+    "text-001": {
+      "original_lines": [
+        "　　良く見ると、幽霊のような何かがうようよしている。"
+      ],
+      "translated_lines": [
+        "　　如果仔细观察，可以看见一些像幽灵一样的东西在蠕动。"
+      ]
+    },
+    "text-002": {
+      "original_lines": [
+        "　　これが怨霊だろうか？"
+      ],
+      "translated_lines": [
+        "　　这便是怨灵吗？"
+      ]
+    },
+    "text-003": {
+      "original_lines": [
+        "魔理沙「これらが怨霊だと？"
+      ],
+      "translated_lines": [
+        "魔理沙  「这些是怨灵？"
+      ]
+    },
+    "text-004": {
+      "original_lines": [
+        "　　　　一丁前に温泉になんて入って……"
+      ],
+      "translated_lines": [
+        "　　　　 像个人儿似地的在泡温泉啊……"
+      ]
+    },
+    "text-005": {
+      "original_lines": [
+        "　　　　何にも怨んでるようには見えないがな」"
+      ],
+      "translated_lines": [
+        "　　　　 真看不出它们有在怨恨什么」"
+      ]
+    },
+    "text-006": {
+      "original_lines": [
+        "　　パチュリーの話だと、この怨霊が何かに取り憑けば",
+        "　　世の中を怨む者になってしまうという。"
+      ],
+      "translated_lines": [
+        "　　帕秋莉说，这些怨灵会依附在什么东西上面",
+        "　　然后使之变得怨恨整个世界。"
+      ]
+    },
+    "text-007": {
+      "original_lines": [
+        "　　見た感じはただの暢気な幽霊なのだが……"
+      ],
+      "translated_lines": [
+        "　　尽管看上去只是快活的幽灵……"
+      ]
+    },
+    "text-008": {
+      "original_lines": [
+        "　　Ending　No.11　　幽霊だと温泉は冷たくなるかもね"
+      ],
+      "translated_lines": [
+        "　　Ending No.11　　幽灵的话会使温泉水冷下来吧"
+      ]
+    },
+    "text-009": {
+      "original_lines": [
+        "　　コンティニューしないでクリアを目指そう！"
+      ],
+      "translated_lines": [
+        "　　以不续关通关为目标努力吧！"
+      ]
+    }
+  }
+}
